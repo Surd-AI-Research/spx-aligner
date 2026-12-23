@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use SPX Aligner in your work, please cite the model."
+type: software
+title: "SPX Aligner: Forced Alignment for Mandarin, English, and Code-Switched Speech"
+authors:
+  - given-names: Shuyang
+    family-names: Fan
+  - name: SurdAI
+repository-code: https://github.com/Surd-AI-Research/spx-aligner
+url: https://huggingface.co/SurdAI/spx-aligner

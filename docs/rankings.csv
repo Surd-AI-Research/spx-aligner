@@ -1,0 +1,161 @@
+Dataset,Clips,Metric,Rank,Configuration,Score
+THCHS-30 / Mandarin reading,2495,F1 at 20 ms,1,Cohere,54.44942
+THCHS-30 / Mandarin reading,2495,F1 at 20 ms,2,Cohere Nano,53.15371
+THCHS-30 / Mandarin reading,2495,F1 at 20 ms,3,Nemotron Ultra V2,52.56829
+THCHS-30 / Mandarin reading,2495,F1 at 20 ms,4,Qwen Ultra,50.76806
+THCHS-30 / Mandarin reading,2495,F1 at 20 ms,5,Qwen3 ForcedAligner 0.6B,49.95438
+THCHS-30 / Mandarin reading,2495,F1 at 20 ms,6,SPX Pro,49.94601
+THCHS-30 / Mandarin reading,2495,F1 at 20 ms,7,SPX Fast,49.83804
+THCHS-30 / Mandarin reading,2495,Hit rate at 80 ms,1,SPX Pro,96.97871
+THCHS-30 / Mandarin reading,2495,Hit rate at 80 ms,2,SPX Fast,96.94611
+THCHS-30 / Mandarin reading,2495,Hit rate at 80 ms,3,Qwen Ultra,95.50372
+THCHS-30 / Mandarin reading,2495,Hit rate at 80 ms,4,Cohere,92.35001
+THCHS-30 / Mandarin reading,2495,Hit rate at 80 ms,5,Nemotron Ultra V2,92.10349
+THCHS-30 / Mandarin reading,2495,Hit rate at 80 ms,6,Qwen3 ForcedAligner 0.6B,90.68555
+THCHS-30 / Mandarin reading,2495,Hit rate at 80 ms,7,Cohere Nano,88.22655
+MELI / All,276,F1 at 20 ms,1,SPX Pro,72.04796
+MELI / All,276,F1 at 20 ms,2,SPX Fast,72.00818
+MELI / All,276,F1 at 20 ms,3,Nemotron Ultra V2,67.43578
+MELI / All,276,F1 at 20 ms,4,Qwen Ultra,64.68917
+MELI / All,276,F1 at 20 ms,5,Cohere,54.71645
+MELI / All,276,F1 at 20 ms,6,Cohere Nano,54.52324
+MELI / All,276,F1 at 20 ms,7,Qwen3 ForcedAligner 0.6B,37.69569
+MELI / All,276,Hit rate at 80 ms,1,SPX Pro,90.95352
+MELI / All,276,Hit rate at 80 ms,2,SPX Fast,90.90806
+MELI / All,276,Hit rate at 80 ms,3,Qwen Ultra,89.61246
+MELI / All,276,Hit rate at 80 ms,4,Nemotron Ultra V2,89.3397
+MELI / All,276,Hit rate at 80 ms,5,Cohere,85.79384
+MELI / All,276,Hit rate at 80 ms,6,Cohere Nano,84.85055
+MELI / All,276,Hit rate at 80 ms,7,Qwen3 ForcedAligner 0.6B,78.15661
+MELI / Mandarin,126,F1 at 20 ms,1,SPX Fast,73.48537
+MELI / Mandarin,126,F1 at 20 ms,2,SPX Pro,73.28956
+MELI / Mandarin,126,F1 at 20 ms,3,Nemotron Ultra V2,70.20737
+MELI / Mandarin,126,F1 at 20 ms,4,Qwen Ultra,66.87399
+MELI / Mandarin,126,F1 at 20 ms,5,Cohere,41.15411
+MELI / Mandarin,126,F1 at 20 ms,6,Cohere Nano,40.35936
+MELI / Mandarin,126,F1 at 20 ms,7,Qwen3 ForcedAligner 0.6B,36.11144
+MELI / Mandarin,126,Hit rate at 80 ms,1,SPX Fast,94.5865
+MELI / Mandarin,126,Hit rate at 80 ms,2,SPX Pro,94.54043
+MELI / Mandarin,126,Hit rate at 80 ms,3,Qwen Ultra,92.81272
+MELI / Mandarin,126,Hit rate at 80 ms,4,Nemotron Ultra V2,92.1677
+MELI / Mandarin,126,Hit rate at 80 ms,5,Cohere,87.03064
+MELI / Mandarin,126,Hit rate at 80 ms,6,Cohere Nano,85.11864
+MELI / Mandarin,126,Hit rate at 80 ms,7,Qwen3 ForcedAligner 0.6B,76.24971
+MELI / English,131,F1 at 20 ms,1,Cohere Nano,71.93048
+MELI / English,131,F1 at 20 ms,2,Cohere,71.56789
+MELI / English,131,F1 at 20 ms,3,SPX Pro,71.49287
+MELI / English,131,F1 at 20 ms,4,SPX Fast,71.24281
+MELI / English,131,F1 at 20 ms,5,Nemotron Ultra V2,65.55389
+MELI / English,131,F1 at 20 ms,6,Qwen Ultra,63.27832
+MELI / English,131,F1 at 20 ms,7,Qwen3 ForcedAligner 0.6B,40.11199
+MELI / English,131,Hit rate at 80 ms,1,SPX Pro,87.97199
+MELI / English,131,Hit rate at 80 ms,2,SPX Fast,87.79695
+MELI / English,131,Hit rate at 80 ms,3,Qwen Ultra,86.92173
+MELI / English,131,Hit rate at 80 ms,3,Nemotron Ultra V2,86.92173
+MELI / English,131,Hit rate at 80 ms,5,Cohere,86.17154
+MELI / English,131,Hit rate at 80 ms,6,Cohere Nano,86.14654
+MELI / English,131,Hit rate at 80 ms,7,Qwen3 ForcedAligner 0.6B,81.89547
+MELI / Code-switching,19,F1 at 20 ms,1,SPX Pro,65.14161
+MELI / Code-switching,19,F1 at 20 ms,2,SPX Fast,64.70588
+MELI / Code-switching,19,F1 at 20 ms,3,Nemotron Ultra V2,57.62527
+MELI / Code-switching,19,F1 at 20 ms,4,Qwen Ultra,56.31808
+MELI / Code-switching,19,F1 at 20 ms,5,Cohere Nano,36.81917
+MELI / Code-switching,19,F1 at 20 ms,6,Cohere,36.16558
+MELI / Code-switching,19,F1 at 20 ms,7,Qwen3 ForcedAligner 0.6B,31.03448
+MELI / Code-switching,19,Hit rate at 80 ms,1,Nemotron Ultra V2,83.66013
+MELI / Code-switching,19,Hit rate at 80 ms,2,SPX Fast,83.2244
+MELI / Code-switching,19,Hit rate at 80 ms,3,SPX Pro,83.00654
+MELI / Code-switching,19,Hit rate at 80 ms,4,Qwen Ultra,82.78867
+MELI / Code-switching,19,Hit rate at 80 ms,5,Cohere Nano,71.02397
+MELI / Code-switching,19,Hit rate at 80 ms,6,Cohere,70.8061
+MELI / Code-switching,19,Hit rate at 80 ms,7,Qwen3 ForcedAligner 0.6B,63.61656
+AMI / English meetings,106,F1 at 20 ms,1,SPX Fast,68.94513826940232
+AMI / English meetings,106,F1 at 20 ms,2,SPX Pro,68.7778768956289
+AMI / English meetings,106,F1 at 20 ms,3,Cohere,65.69655
+AMI / English meetings,106,F1 at 20 ms,4,Cohere Nano,64.46253
+AMI / English meetings,106,F1 at 20 ms,5,Nemotron Ultra V2,56.75364
+AMI / English meetings,106,F1 at 20 ms,6,WWBE Long,51.95138
+AMI / English meetings,106,F1 at 20 ms,7,WWBE OnePass,46.08408
+AMI / English meetings,106,F1 at 20 ms,8,Qwen Ultra,44.63649
+AMI / English meetings,106,F1 at 20 ms,9,Qwen3 ForcedAligner 0.6B,35.32208
+AMI / English meetings,106,Hit rate at 80 ms,1,SPX Pro,85.67499256616117
+AMI / English meetings,106,Hit rate at 80 ms,2,SPX Fast,85.58578650014867
+AMI / English meetings,106,Hit rate at 80 ms,3,Nemotron Ultra V2,76.011
+AMI / English meetings,106,Hit rate at 80 ms,4,Cohere,73.78085
+AMI / English meetings,106,Hit rate at 80 ms,5,Cohere Nano,72.73268
+AMI / English meetings,106,Hit rate at 80 ms,6,WWBE Long,66.77817
+AMI / English meetings,106,Hit rate at 80 ms,7,Qwen Ultra,64.08712
+AMI / English meetings,106,Hit rate at 80 ms,8,WWBE OnePass,60.2364
+AMI / English meetings,106,Hit rate at 80 ms,9,Qwen3 ForcedAligner 0.6B,53.53851
+ICSI / English meetings,674,F1 at 20 ms,1,Cohere,67.85323
+ICSI / English meetings,674,F1 at 20 ms,2,Cohere Nano,67.8361
+ICSI / English meetings,674,F1 at 20 ms,3,SPX Pro,65.45156
+ICSI / English meetings,674,F1 at 20 ms,4,SPX Fast,64.63615
+ICSI / English meetings,674,F1 at 20 ms,5,Nemotron Ultra V2,61.91243
+ICSI / English meetings,674,F1 at 20 ms,6,WWBE OnePass,61.77065
+ICSI / English meetings,674,F1 at 20 ms,7,WWBE Long,61.48865
+ICSI / English meetings,674,F1 at 20 ms,8,Qwen Ultra,51.51603
+ICSI / English meetings,674,F1 at 20 ms,9,Qwen3 ForcedAligner 0.6B,39.922
+ICSI / English meetings,674,Hit rate at 80 ms,1,Nemotron Ultra V2,87.30643
+ICSI / English meetings,674,Hit rate at 80 ms,2,Cohere,86.59381
+ICSI / English meetings,674,Hit rate at 80 ms,3,Cohere Nano,86.32315
+ICSI / English meetings,674,Hit rate at 80 ms,4,SPX Pro,82.67781
+ICSI / English meetings,674,Hit rate at 80 ms,5,WWBE OnePass,82.3866
+ICSI / English meetings,674,Hit rate at 80 ms,6,SPX Fast,82.3078
+ICSI / English meetings,674,Hit rate at 80 ms,7,WWBE Long,82.03714
+ICSI / English meetings,674,Hit rate at 80 ms,8,Qwen Ultra,79.78964
+ICSI / English meetings,674,Hit rate at 80 ms,9,Qwen3 ForcedAligner 0.6B,70.34055
+ICSI / Interruptions,225,F1 at 20 ms,1,Cohere,64.92931
+ICSI / Interruptions,225,F1 at 20 ms,2,Cohere Nano,64.52052
+ICSI / Interruptions,225,F1 at 20 ms,3,SPX Pro,62.06779
+ICSI / Interruptions,225,F1 at 20 ms,4,SPX Fast,60.75626
+ICSI / Interruptions,225,F1 at 20 ms,5,WWBE Long,60.48889
+ICSI / Interruptions,225,F1 at 20 ms,6,WWBE OnePass,60.29637
+ICSI / Interruptions,225,F1 at 20 ms,7,Nemotron Ultra V2,59.00187
+ICSI / Interruptions,225,F1 at 20 ms,8,Qwen Ultra,50.57912
+ICSI / Interruptions,225,F1 at 20 ms,9,Qwen3 ForcedAligner 0.6B,39.31978
+ICSI / Interruptions,225,Hit rate at 80 ms,1,Nemotron Ultra V2,83.90393
+ICSI / Interruptions,225,Hit rate at 80 ms,2,Cohere,82.37098
+ICSI / Interruptions,225,Hit rate at 80 ms,3,Cohere Nano,81.84296
+ICSI / Interruptions,225,Hit rate at 80 ms,4,WWBE OnePass,81.2979
+ICSI / Interruptions,225,Hit rate at 80 ms,5,WWBE Long,81.22977
+ICSI / Interruptions,225,Hit rate at 80 ms,6,SPX Pro,80.24187
+ICSI / Interruptions,225,Hit rate at 80 ms,7,SPX Fast,79.69681
+ICSI / Interruptions,225,Hit rate at 80 ms,8,Qwen Ultra,77.02265
+ICSI / Interruptions,225,Hit rate at 80 ms,9,Qwen3 ForcedAligner 0.6B,68.42105
+ICSI / Over 30 s,224,F1 at 20 ms,1,Cohere Nano,67.78342
+ICSI / Over 30 s,224,F1 at 20 ms,2,Cohere,67.63303
+ICSI / Over 30 s,224,F1 at 20 ms,3,SPX Pro,65.14884
+ICSI / Over 30 s,224,F1 at 20 ms,4,SPX Fast,64.34239
+ICSI / Over 30 s,224,F1 at 20 ms,5,Nemotron Ultra V2,61.82709
+ICSI / Over 30 s,224,F1 at 20 ms,6,WWBE OnePass,60.77745
+ICSI / Over 30 s,224,F1 at 20 ms,7,WWBE Long,60.18567
+ICSI / Over 30 s,224,F1 at 20 ms,8,Qwen Ultra,50.04408
+ICSI / Over 30 s,224,F1 at 20 ms,9,Qwen3 ForcedAligner 0.6B,38.46555
+ICSI / Over 30 s,224,Hit rate at 80 ms,1,Nemotron Ultra V2,87.45981
+ICSI / Over 30 s,224,Hit rate at 80 ms,2,Cohere,86.78042
+ICSI / Over 30 s,224,Hit rate at 80 ms,3,Cohere Nano,86.56778
+ICSI / Over 30 s,224,Hit rate at 80 ms,4,SPX Pro,81.60461
+ICSI / Over 30 s,224,Hit rate at 80 ms,5,SPX Fast,81.27269
+ICSI / Over 30 s,224,Hit rate at 80 ms,6,WWBE OnePass,80.7437
+ICSI / Over 30 s,224,Hit rate at 80 ms,7,WWBE Long,80.15766
+ICSI / Over 30 s,224,Hit rate at 80 ms,8,Qwen Ultra,78.26989
+ICSI / Over 30 s,224,Hit rate at 80 ms,9,Qwen3 ForcedAligner 0.6B,68.17239
+ICSI / Monologues,74,F1 at 20 ms,1,Cohere Nano,72.02958
+ICSI / Monologues,74,F1 at 20 ms,2,Cohere,72.00472
+ICSI / Monologues,74,F1 at 20 ms,3,WWBE OnePass,69.43823
+ICSI / Monologues,74,F1 at 20 ms,4,WWBE Long,69.30773
+ICSI / Monologues,74,F1 at 20 ms,5,SPX Pro,68.69873
+ICSI / Monologues,74,F1 at 20 ms,6,SPX Fast,67.81009
+ICSI / Monologues,74,F1 at 20 ms,7,Nemotron Ultra V2,65.05717
+ICSI / Monologues,74,F1 at 20 ms,8,Qwen Ultra,56.22048
+ICSI / Monologues,74,F1 at 20 ms,9,Qwen3 ForcedAligner 0.6B,44.39597
+ICSI / Monologues,74,Hit rate at 80 ms,1,Cohere,91.87174
+ICSI / Monologues,74,Hit rate at 80 ms,2,WWBE Long,91.85931
+ICSI / Monologues,74,Hit rate at 80 ms,3,WWBE OnePass,91.73502
+ICSI / Monologues,74,Hit rate at 80 ms,4,Cohere Nano,91.62317
+ICSI / Monologues,74,Hit rate at 80 ms,5,Nemotron Ultra V2,91.23788
+ICSI / Monologues,74,Hit rate at 80 ms,6,Qwen Ultra,88.04375
+ICSI / Monologues,74,Hit rate at 80 ms,7,SPX Pro,87.04947
+ICSI / Monologues,74,Hit rate at 80 ms,8,SPX Fast,86.65175
+ICSI / Monologues,74,Hit rate at 80 ms,9,Qwen3 ForcedAligner 0.6B,80.25106

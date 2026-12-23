@@ -1,0 +1,12 @@
+Rank,Configuration,Hit rate at 80 ms (%),95% CI,F1 at 20 ms,Missing units,Units over 1 s,Drifted segments,Hits,Source
+1,SPX Balanced,85.16,84.49–85.89,37.77,0,542,7,273363,Release evaluation
+2,SPX Pro,85.07,84.39–85.80,37.68,0,597,8,273055,Release evaluation
+3,SPX Fast,84.84,84.13–85.61,37.64,0,658,8,272329,Release evaluation
+4,Nemotron Ultra V2,75.99,74.69–77.51,34.00,166,1444,18,243910,Archived segment scores
+5,Qwen Ultra + Local Head,75.93,74.14–77.63,30.85,0,2412,33,243743,Archived segment scores
+6,Zyphra FuseAlign 60k,68.52,66.81–70.31,25.41,13872,3832,45,219940,Rescored predictions
+7,Cohere 2B (split),62.14,60.73–63.63,20.57,0,742,6,199467,Rescored predictions
+8,Cohere Nano 450M (split),61.41,60.21–62.77,20.30,0,938,16,197136,Rescored predictions
+9,Cohere 2B,58.71,57.40–60.05,20.08,17946,257,4,188461,Rescored predictions
+10,Qwen3 ForcedAligner 0.6B,57.89,56.19–59.80,22.22,32506,1029,3,185809,Archived segment scores
+11,Qwen3 ASR 1.7B (attention),10.09,9.85–10.38,4.41,4515,1655,31,32388,Rescored predictions

@@ -1,0 +1,900 @@
+Group,Configuration,Clips,Hit rate at 80 ms,F1 at 20 ms,Missing,Over 1 s,Drifted clips
+SPX Align Bench · Overall,SPX Balanced,6883,85.16%,37.77,0,542,7
+SPX Align Bench · Overall,SPX Pro,6883,85.07%,37.68,0,597,8
+SPX Align Bench · Overall,SPX Fast,6883,84.84%,37.64,0,658,8
+SPX Align Bench · Overall,Nemotron Ultra V2,6883,75.99%,34.00,166,1444,18
+SPX Align Bench · Overall,Qwen Ultra + Local Head,6883,75.93%,30.85,0,2412,33
+SPX Align Bench · Overall,Zyphra FuseAlign 60k,6883,68.52%,25.41,13872,3832,45
+SPX Align Bench · Overall,Cohere 2B (split),6883,62.14%,20.57,0,742,6
+SPX Align Bench · Overall,Cohere Nano 450M (split),6883,61.41%,20.30,0,938,16
+SPX Align Bench · Overall,Cohere 2B,6883,58.71%,20.08,17946,257,4
+SPX Align Bench · Overall,Qwen3 ForcedAligner 0.6B,6883,57.89%,22.22,32506,1029,3
+SPX Align Bench · Overall,Qwen3 ASR 1.7B (attention),6883,10.09%,4.41,4515,1655,31
+Release regression · Overall,SPX Pro,2022,94.07%,76.48,0,233,2
+Release regression · Overall,SPX Fast,2022,93.94%,75.57,0,230,2
+Release regression · Mandarin,SPX Pro,135,94.85%,72.58,0,14,0
+Release regression · Mandarin,SPX Fast,135,94.65%,71.99,0,13,0
+Release regression · English,SPX Pro,1811,94.34%,77.49,0,204,2
+Release regression · English,SPX Fast,1811,94.20%,76.49,0,201,2
+Release regression · Code-switching,SPX Fast,76,89.33%,70.83,0,16,0
+Release regression · Code-switching,SPX Pro,76,89.33%,71.06,0,15,0
+Release regression · Conversations and meetings,SPX Fast,141,84.37%,70.96,0,102,0
+Release regression · Conversations and meetings,SPX Pro,141,84.26%,71.26,0,104,0
+Release regression · Long utterances,SPX Pro,386,96.56%,74.22,0,12,0
+Release regression · Long utterances,SPX Fast,386,96.30%,72.31,0,11,0
+Release regression · Extended MELI,SPX Pro,343,91.31%,71.49,0,117,2
+Release regression · Extended MELI,SPX Fast,343,91.15%,71.02,0,117,2
+Release regression · Extended TIMIT,SPX Pro,1152,97.54%,87.96,0,0,0
+Release regression · Extended TIMIT,SPX Fast,1152,97.52%,87.83,0,0,0
+Prior regression · all,Nemotron Ultra V2,2022,92.23%,66.58,7,222,2
+Prior regression · all,Qwen Ultra,2022,91.36%,61.27,0,467,2
+Prior regression · all,Cohere (split),2022,90.54%,66.38,0,407,3
+Prior regression · all,Cohere Nano (split),2022,90.16%,66.55,0,452,2
+Prior regression · all,Qwen3 ForcedAligner 0.6B,2022,81.17%,42.18,2384,758,5
+Prior regression · en,WWBE,1811,93.18%,73.60,0,390,2
+Prior regression · en,Nemotron Ultra V2,1811,92.71%,66.40,0,203,2
+Prior regression · en,Cohere (split),1811,91.81%,72.30,0,319,2
+Prior regression · en,Cohere Nano (split),1811,91.69%,72.73,0,362,2
+Prior regression · en,Qwen Ultra,1811,91.36%,60.41,0,419,2
+Prior regression · en,Nyra XLS-R,1811,90.95%,66.00,16,410,2
+Prior regression · en,Qwen3 ForcedAligner 0.6B,1811,82.66%,43.61,1819,659,4
+Prior regression · blind,Nemotron Ultra V2,141,79.68%,60.47,0,113,0
+Prior regression · blind,v1,141,78.78%,48.17,0,120,0
+Prior regression · blind,WWBE,141,76.76%,59.25,0,267,0
+Prior regression · blind,Cohere (split),141,76.68%,66.12,0,170,0
+Prior regression · blind,Cohere Nano (split),141,76.02%,65.86,0,180,0
+Prior regression · blind,Nyra XLS-R,141,74.17%,57.06,3,270,0
+Prior regression · blind,Qwen Ultra,141,73.50%,52.20,0,275,0
+Prior regression · blind,Qwen3 ForcedAligner 0.6B,141,64.57%,41.68,391,301,0
+Prior regression · long49,WWBE,386,96.83%,68.94,0,26,0
+Prior regression · long49,Nemotron Ultra V2,386,96.51%,64.68,0,10,0
+Prior regression · long49,Qwen Ultra,386,95.72%,60.88,0,46,0
+Prior regression · long49,Cohere (split),386,94.81%,73.08,0,59,0
+Prior regression · long49,Cohere Nano (split),386,94.53%,73.55,0,89,0
+Prior regression · long49,Nyra XLS-R,386,94.48%,66.80,8,59,0
+Prior regression · long49,Qwen3 ForcedAligner 0.6B,386,83.59%,46.18,1064,278,3
+Prior regression · timit_more,WWBE,1152,96.90%,88.88,0,0,0
+Prior regression · timit_more,Cohere Nano (split),1152,95.98%,73.87,0,0,0
+Prior regression · timit_more,Cohere (split),1152,95.62%,73.43,0,0,0
+Prior regression · timit_more,Nemotron Ultra V2,1152,94.98%,71.45,0,0,0
+Prior regression · timit_more,Nyra XLS-R,1152,94.93%,70.13,0,0,0
+Prior regression · timit_more,Qwen Ultra,1152,93.76%,61.74,0,0,0
+Prior regression · timit_more,Qwen3 ForcedAligner 0.6B,1152,88.89%,41.39,219,0,0
+Prior regression · meli80,Qwen Ultra,343,89.80%,64.39,0,146,2
+Prior regression · meli80,Nemotron Ultra V2,343,88.71%,66.95,7,99,2
+Prior regression · meli80,v1,343,88.06%,59.16,7,99,2
+Prior regression · meli80,Cohere (split),343,85.51%,52.12,0,178,3
+Prior regression · meli80,Cohere Nano (split),343,84.51%,51.84,0,183,2
+Prior regression · meli80,Qwen3 ForcedAligner 0.6B,343,77.19%,37.99,710,179,2
+Prior regression · zh,Qwen Ultra,135,92.98%,66.07,0,25,0
+Prior regression · zh,Nemotron Ultra V2,135,92.60%,68.69,5,10,0
+Prior regression · zh,v1,135,91.83%,62.56,5,11,0
+Prior regression · zh,Cohere (split),135,86.93%,41.30,0,45,1
+Prior regression · zh,Cohere Nano (split),135,85.60%,40.56,0,45,0
+Prior regression · zh,Qwen3 ForcedAligner 0.6B,135,76.31%,36.39,357,65,1
+Prior regression · mixed,Qwen Ultra,76,88.47%,63.01,0,23,0
+Prior regression · mixed,Nemotron Ultra V2,76,85.70%,64.82,2,9,0
+Prior regression · mixed,v1,76,85.42%,58.15,2,10,0
+Prior regression · mixed,Cohere (split),76,81.52%,39.33,0,43,0
+Prior regression · mixed,Cohere Nano (split),76,79.72%,38.02,0,45,0
+Prior regression · mixed,Qwen3 ForcedAligner 0.6B,76,71.71%,34.99,208,34,0
+Cross-system subsets · meli-en-short,MFA,55,90.22%,85.89,0,9,0
+Cross-system subsets · meli-en-short,Zyphra FuseAlign,55,89.65%,51.93,2,12,1
+Cross-system subsets · meli-en-short,Cohere (split),55,87.77%,73.89,0,13,1
+Cross-system subsets · meli-en-short,Cohere,55,87.68%,73.85,0,13,1
+Cross-system subsets · meli-en-short,Qwen Ultra,55,87.39%,62.75,0,14,1
+Cross-system subsets · meli-en-short,WWBE,55,86.64%,68.02,0,14,1
+Cross-system subsets · meli-en-short,Cohere Nano,55,86.36%,72.39,0,13,1
+Cross-system subsets · meli-en-short,Cohere Nano (split),55,86.36%,72.30,0,13,1
+Cross-system subsets · meli-en-short,Nyra XLS-R,55,86.17%,63.72,1,12,1
+Cross-system subsets · meli-en-short,nyra,55,86.08%,66.89,0,13,1
+Cross-system subsets · meli-en-short,Nemotron Ultra V2,55,85.89%,64.77,0,13,1
+Cross-system subsets · meli-en-short,v1,55,85.70%,55.13,0,13,1
+Cross-system subsets · meli-en-short,Qwen3 ForcedAligner 0.6B,55,81.84%,45.88,36,12,1
+Cross-system subsets · meli-en-short,hubert,55,76.11%,50.52,8,16,1
+Cross-system subsets · meli-en-short,PocketSphinx,55,71.21%,63.86,131,14,1
+Cross-system subsets · meli-en-short,Meta MMS-FA,55,61.99%,27.14,0,14,1
+Cross-system subsets · meli-en-short,WhisperX,55,57.57%,21.02,0,16,1
+Cross-system subsets · meli-en-short,ctc,55,55.97%,24.27,0,13,1
+Cross-system subsets · meli-en-short,NeMo FA,55,55.97%,24.27,0,13,1
+Cross-system subsets · meli-en-short,stable-ts,55,46.28%,24.24,14,16,1
+Cross-system subsets · meli-en-short,FunASR,55,14.21%,8.84,0,76,1
+Cross-system subsets · all,Qwen Ultra,1137,92.65%,66.04,0,213,1
+Cross-system subsets · all,Nemotron Ultra V2,1137,92.50%,73.74,92,112,1
+Cross-system subsets · all,v1,1137,92.16%,57.61,92,117,1
+Cross-system subsets · all,Cohere (split),1137,90.26%,54.58,0,163,1
+Cross-system subsets · all,Cohere Nano (split),1137,88.66%,54.32,0,186,1
+Cross-system subsets · all,Qwen3 ForcedAligner 0.6B,1137,85.04%,39.06,1026,291,1
+Cross-system subsets · all,hubert,1137,83.02%,58.00,252,458,3
+Cross-system subsets · all,WhisperX,1137,70.96%,21.84,0,551,8
+Cross-system subsets · all,stable-ts,1137,59.32%,29.34,433,456,1
+Cross-system subsets · all,FunASR,1137,43.13%,16.41,2,2630,45
+Cross-system subsets · all,ctc,1137,39.49%,22.73,0,290,1
+Cross-system subsets · all,NeMo FA,1137,39.49%,22.73,0,290,1
+Cross-system subsets · meli-mixed-short,Qwen Ultra,19,84.01%,56.34,0,4,0
+Cross-system subsets · meli-mixed-short,Nemotron Ultra V2,19,82.23%,58.07,1,4,0
+Cross-system subsets · meli-mixed-short,v1,19,80.96%,52.86,1,4,0
+Cross-system subsets · meli-mixed-short,hubert,19,80.20%,55.92,3,4,0
+Cross-system subsets · meli-mixed-short,Cohere (split),19,78.17%,37.18,0,5,0
+Cross-system subsets · meli-mixed-short,Cohere Nano (split),19,73.86%,35.28,0,5,0
+Cross-system subsets · meli-mixed-short,Cohere,19,73.10%,35.06,18,4,0
+Cross-system subsets · meli-mixed-short,Zyphra FuseAlign,19,72.33%,53.75,14,6,0
+Cross-system subsets · meli-mixed-short,Cohere Nano,19,69.04%,33.90,18,4,0
+Cross-system subsets · meli-mixed-short,Qwen3 ForcedAligner 0.6B,19,68.53%,34.26,32,5,0
+Cross-system subsets · meli-mixed-short,WhisperX,19,56.09%,10.53,0,12,0
+Cross-system subsets · meli-mixed-short,stable-ts,19,54.31%,22.85,22,6,0
+Cross-system subsets · meli-mixed-short,ctc,19,41.37%,15.23,0,10,0
+Cross-system subsets · meli-mixed-short,NeMo FA,19,41.37%,15.23,0,10,0
+Cross-system subsets · meli-mixed-short,FunASR,19,37.06%,17.13,0,11,0
+Cross-system subsets · meli-zh-short,Qwen Ultra,55,92.69%,64.16,0,1,0
+Cross-system subsets · meli-zh-short,v1,55,91.04%,62.03,1,1,0
+Cross-system subsets · meli-zh-short,Nemotron Ultra V2,55,90.63%,68.26,1,1,0
+Cross-system subsets · meli-zh-short,MFA,55,90.01%,84.50,0,2,0
+Cross-system subsets · meli-zh-short,hubert,55,88.47%,62.83,13,2,0
+Cross-system subsets · meli-zh-short,Cohere (split),55,85.89%,44.75,0,5,0
+Cross-system subsets · meli-zh-short,Cohere Nano (split),55,84.86%,45.06,0,3,0
+Cross-system subsets · meli-zh-short,Cohere,55,81.05%,43.65,61,1,0
+Cross-system subsets · meli-zh-short,Cohere Nano,55,79.71%,43.54,61,1,0
+Cross-system subsets · meli-zh-short,Zyphra FuseAlign,55,78.78%,55.22,44,3,0
+Cross-system subsets · meli-zh-short,sofa,55,75.80%,46.70,19,6,0
+Cross-system subsets · meli-zh-short,Qwen3 ForcedAligner 0.6B,55,75.18%,39.92,86,1,0
+Cross-system subsets · meli-zh-short,FunASR,55,55.51%,25.03,0,2,0
+Cross-system subsets · meli-zh-short,WhisperX,55,54.69%,9.53,0,15,0
+Cross-system subsets · meli-zh-short,stable-ts,55,51.29%,23.66,19,8,0
+Cross-system subsets · meli-zh-short,ctc,55,37.69%,14.73,0,1,0
+Cross-system subsets · meli-zh-short,NeMo FA,55,37.69%,14.73,0,1,0
+Cross-system subsets · ami,Zyphra FuseAlign,40,78.69%,56.31,13,53,0
+Cross-system subsets · ami,WWBE,40,76.87%,61.08,0,78,0
+Cross-system subsets · ami,Nemotron Ultra V2,40,76.22%,58.35,0,43,0
+Cross-system subsets · ami,Cohere,40,76.15%,66.34,0,47,0
+Cross-system subsets · ami,Cohere (split),40,76.15%,66.21,0,47,0
+Cross-system subsets · ami,nyra,40,75.96%,64.42,0,69,0
+Cross-system subsets · ami,v1,40,75.96%,49.02,0,46,0
+Cross-system subsets · ami,Cohere Nano,40,75.76%,65.30,0,50,0
+Cross-system subsets · ami,Cohere Nano (split),40,75.57%,65.04,0,50,0
+Cross-system subsets · ami,Nyra XLS-R,40,72.71%,54.89,3,61,0
+Cross-system subsets · ami,Qwen Ultra,40,72.19%,49.80,0,85,0
+Cross-system subsets · ami,MFA,40,63.55%,56.30,0,194,3
+Cross-system subsets · ami,Qwen3 ForcedAligner 0.6B,40,63.09%,39.69,138,103,0
+Cross-system subsets · ami,hubert,40,60.04%,37.83,17,97,0
+Cross-system subsets · ami,Meta MMS-FA,40,58.87%,27.00,0,91,0
+Cross-system subsets · ami,ctc,40,58.41%,28.04,0,94,0
+Cross-system subsets · ami,NeMo FA,40,58.41%,28.04,0,94,0
+Cross-system subsets · ami,WhisperX,40,52.89%,22.90,0,166,5
+Cross-system subsets · ami,PocketSphinx,40,49.32%,50.02,349,171,3
+Cross-system subsets · ami,stable-ts,40,46.00%,24.98,47,94,0
+Cross-system subsets · ami,FunASR,40,7.47%,4.52,0,596,11
+Cross-system subsets · meli-zh-long,Qwen Ultra,15,91.28%,65.21,0,5,0
+Cross-system subsets · meli-zh-long,MFA,15,90.83%,84.45,0,10,0
+Cross-system subsets · meli-zh-long,Nemotron Ultra V2,15,90.16%,67.86,1,2,0
+Cross-system subsets · meli-zh-long,v1,15,88.81%,59.24,1,2,0
+Cross-system subsets · meli-zh-long,Cohere (split),15,85.68%,38.93,0,11,0
+Cross-system subsets · meli-zh-long,Cohere Nano (split),15,84.34%,39.48,0,8,0
+Cross-system subsets · meli-zh-long,hubert,15,82.77%,59.30,12,24,0
+Cross-system subsets · meli-zh-long,Zyphra FuseAlign,15,80.31%,52.90,15,6,0
+Cross-system subsets · meli-zh-long,Cohere,15,79.19%,38.56,33,7,0
+Cross-system subsets · meli-zh-long,Cohere Nano,15,79.19%,38.91,33,5,0
+Cross-system subsets · meli-zh-long,Qwen3 ForcedAligner 0.6B,15,75.17%,32.98,45,12,0
+Cross-system subsets · meli-zh-long,sofa,15,68.68%,42.39,14,31,0
+Cross-system subsets · meli-zh-long,WhisperX,15,53.69%,10.96,0,32,0
+Cross-system subsets · meli-zh-long,stable-ts,15,48.32%,22.75,15,27,0
+Cross-system subsets · meli-zh-long,ctc,15,30.87%,13.42,0,7,0
+Cross-system subsets · meli-zh-long,NeMo FA,15,30.87%,13.42,0,7,0
+Cross-system subsets · meli-zh-long,FunASR,15,4.47%,1.23,0,222,7
+Cross-system subsets · meli-mixed-long,Qwen Ultra,20,83.71%,54.19,0,8,0
+Cross-system subsets · meli-mixed-long,Nemotron Ultra V2,20,82.74%,59.52,0,6,0
+Cross-system subsets · meli-mixed-long,v1,20,82.10%,52.66,0,6,0
+Cross-system subsets · meli-mixed-long,Cohere (split),20,77.90%,35.73,0,15,0
+Cross-system subsets · meli-mixed-long,Cohere Nano (split),20,75.81%,34.52,0,13,0
+Cross-system subsets · meli-mixed-long,Cohere,20,75.16%,35.01,29,14,0
+Cross-system subsets · meli-mixed-long,Zyphra FuseAlign,20,73.55%,47.47,14,10,0
+Cross-system subsets · meli-mixed-long,Cohere Nano,20,72.90%,33.77,29,17,0
+Cross-system subsets · meli-mixed-long,hubert,20,71.77%,51.82,30,27,0
+Cross-system subsets · meli-mixed-long,Qwen3 ForcedAligner 0.6B,20,66.29%,30.34,60,17,0
+Cross-system subsets · meli-mixed-long,WhisperX,20,44.68%,11.21,0,59,0
+Cross-system subsets · meli-mixed-long,stable-ts,20,41.45%,20.55,28,41,0
+Cross-system subsets · meli-mixed-long,FunASR,20,27.10%,12.26,0,172,6
+Cross-system subsets · meli-mixed-long,ctc,20,24.84%,11.37,0,31,0
+Cross-system subsets · meli-mixed-long,NeMo FA,20,24.84%,11.37,0,31,0
+Cross-system subsets · timit-core,WWBE,192,96.69%,89.55,0,0,0
+Cross-system subsets · timit-core,Cohere Nano (split),192,96.62%,75.22,0,0,0
+Cross-system subsets · timit-core,Cohere Nano,192,96.56%,75.13,0,0,0
+Cross-system subsets · timit-core,Cohere,192,96.18%,75.06,0,0,0
+Cross-system subsets · timit-core,Cohere (split),192,96.18%,75.00,0,0,0
+Cross-system subsets · timit-core,Nyra XLS-R,192,95.54%,71.72,0,0,0
+Cross-system subsets · timit-core,Nemotron Ultra V2,192,95.22%,73.12,0,0,0
+Cross-system subsets · timit-core,v1,192,94.78%,60.41,0,0,0
+Cross-system subsets · timit-core,MFA,192,94.52%,68.63,0,0,0
+Cross-system subsets · timit-core,Qwen Ultra,192,94.08%,62.67,0,0,0
+Cross-system subsets · timit-core,Zyphra FuseAlign,192,93.44%,47.10,0,0,0
+Cross-system subsets · timit-core,nyra,192,92.87%,68.34,0,0,0
+Cross-system subsets · timit-core,Qwen3 ForcedAligner 0.6B,192,88.85%,41.38,47,0,0
+Cross-system subsets · timit-core,Meta MMS-FA,192,83.63%,35.32,0,0,0
+Cross-system subsets · timit-core,hubert,192,81.59%,62.19,1,1,0
+Cross-system subsets · timit-core,PocketSphinx,192,81.53%,63.16,8,0,0
+Cross-system subsets · timit-core,ctc,192,71.15%,25.73,0,0,0
+Cross-system subsets · timit-core,NeMo FA,192,71.15%,25.73,0,0,0
+Cross-system subsets · timit-core,WhisperX,192,68.15%,28.06,0,0,0
+Cross-system subsets · timit-core,stable-ts,192,50.19%,24.86,6,0,0
+Cross-system subsets · timit-core,FunASR,192,39.87%,16.40,0,0,0
+Cross-system subsets · buckeye-rebuilt,Zyphra FuseAlign,96,99.84%,81.60,0,0,0
+Cross-system subsets · buckeye-rebuilt,WWBE,96,99.84%,76.79,0,0,0
+Cross-system subsets · buckeye-rebuilt,Nyra XLS-R,96,99.53%,77.86,1,0,0
+Cross-system subsets · buckeye-rebuilt,Qwen Ultra,96,99.38%,71.20,0,0,0
+Cross-system subsets · buckeye-rebuilt,nyra,96,99.22%,91.38,0,0,0
+Cross-system subsets · buckeye-rebuilt,Nemotron Ultra V2,96,99.07%,77.02,0,0,0
+Cross-system subsets · buckeye-rebuilt,MFA,96,98.76%,88.51,0,0,0
+Cross-system subsets · buckeye-rebuilt,v1,96,98.60%,54.12,0,0,0
+Cross-system subsets · buckeye-rebuilt,Cohere Nano,96,96.74%,83.00,0,0,0
+Cross-system subsets · buckeye-rebuilt,Cohere Nano (split),96,96.74%,83.00,0,0,0
+Cross-system subsets · buckeye-rebuilt,Cohere,96,96.43%,81.60,0,0,0
+Cross-system subsets · buckeye-rebuilt,Cohere (split),96,96.12%,81.60,0,0,0
+Cross-system subsets · buckeye-rebuilt,Qwen3 ForcedAligner 0.6B,96,89.60%,56.69,39,0,0
+Cross-system subsets · buckeye-rebuilt,Meta MMS-FA,96,89.44%,43.56,0,0,0
+Cross-system subsets · buckeye-rebuilt,PocketSphinx,96,89.29%,82.00,55,0,0
+Cross-system subsets · buckeye-rebuilt,ctc,96,88.04%,44.80,0,0,0
+Cross-system subsets · buckeye-rebuilt,NeMo FA,96,88.04%,44.80,0,0,0
+Cross-system subsets · buckeye-rebuilt,WhisperX,96,84.32%,37.50,0,0,0
+Cross-system subsets · buckeye-rebuilt,hubert,96,80.90%,43.75,24,0,0
+Cross-system subsets · buckeye-rebuilt,stable-ts,96,77.48%,48.95,5,0,0
+Cross-system subsets · buckeye-rebuilt,FunASR,96,42.55%,20.19,0,0,0
+Cross-system subsets · buckeye-s05,Nemotron Ultra V2,123,96.54%,79.99,0,3,0
+Cross-system subsets · buckeye-s05,v1,123,96.43%,66.18,0,4,0
+Cross-system subsets · buckeye-s05,WWBE,123,96.29%,82.14,0,18,0
+Cross-system subsets · buckeye-s05,Qwen Ultra,123,94.69%,71.86,0,19,0
+Cross-system subsets · buckeye-s05,Cohere,123,93.37%,72.23,0,18,0
+Cross-system subsets · buckeye-s05,Cohere (split),123,93.37%,72.21,0,19,0
+Cross-system subsets · buckeye-s05,Cohere Nano,123,92.62%,71.96,0,30,0
+Cross-system subsets · buckeye-s05,Cohere Nano (split),123,92.59%,71.94,0,30,0
+Cross-system subsets · buckeye-s05,Nyra XLS-R,123,91.25%,68.88,2,29,0
+Cross-system subsets · buckeye-s05,Zyphra FuseAlign,123,90.80%,48.89,33,15,0
+Cross-system subsets · buckeye-s05,nyra,123,88.53%,64.50,0,47,0
+Cross-system subsets · buckeye-s05,Qwen3 ForcedAligner 0.6B,123,84.76%,41.07,304,72,0
+Cross-system subsets · buckeye-s05,PocketSphinx,123,76.48%,59.95,149,290,10
+Cross-system subsets · buckeye-s05,Meta MMS-FA,123,74.83%,31.91,0,184,3
+Cross-system subsets · buckeye-s05,hubert,123,74.31%,54.88,131,183,2
+Cross-system subsets · buckeye-s05,ctc,123,74.14%,26.95,0,43,0
+Cross-system subsets · buckeye-s05,NeMo FA,123,74.14%,26.95,0,43,0
+Cross-system subsets · buckeye-s05,MFA,123,73.64%,56.96,176,614,16
+Cross-system subsets · buckeye-s05,WhisperX,123,72.01%,26.97,0,83,0
+Cross-system subsets · buckeye-s05,stable-ts,123,49.07%,23.39,198,182,0
+Cross-system subsets · buckeye-s05,FunASR,123,12.34%,5.86,0,939,8
+Cross-system subsets · ami-mix-holdout,WWBE,24,74.64%,56.80,0,54,0
+Cross-system subsets · ami-mix-holdout,Zyphra FuseAlign,24,74.15%,53.59,6,37,0
+Cross-system subsets · ami-mix-holdout,Nemotron Ultra V2,24,73.06%,55.46,0,22,0
+Cross-system subsets · ami-mix-holdout,v1,24,72.94%,47.82,0,23,0
+Cross-system subsets · ami-mix-holdout,Cohere,24,71.72%,62.50,0,37,0
+Cross-system subsets · ami-mix-holdout,Cohere (split),24,71.72%,62.56,0,38,0
+Cross-system subsets · ami-mix-holdout,nyra,24,71.60%,61.23,0,62,0
+Cross-system subsets · ami-mix-holdout,Cohere Nano,24,71.24%,61.83,0,43,0
+Cross-system subsets · ami-mix-holdout,Cohere Nano (split),24,71.24%,61.83,0,43,0
+Cross-system subsets · ami-mix-holdout,Nyra XLS-R,24,68.45%,50.42,0,52,0
+Cross-system subsets · ami-mix-holdout,Qwen Ultra,24,67.96%,46.30,0,67,0
+Cross-system subsets · ami-mix-holdout,Qwen3 ForcedAligner 0.6B,24,59.34%,39.99,90,66,0
+Cross-system subsets · ami-mix-holdout,Meta MMS-FA,24,56.55%,24.27,0,103,0
+Cross-system subsets · ami-mix-holdout,ctc,24,55.10%,26.46,0,86,0
+Cross-system subsets · ami-mix-holdout,NeMo FA,24,55.10%,26.46,0,86,0
+Cross-system subsets · ami-mix-holdout,hubert,24,53.16%,32.13,8,95,0
+Cross-system subsets · ami-mix-holdout,PocketSphinx,24,51.94%,47.74,31,199,4
+Cross-system subsets · ami-mix-holdout,WhisperX,24,50.85%,19.42,0,144,2
+Cross-system subsets · ami-mix-holdout,MFA,24,44.42%,43.12,50,235,5
+Cross-system subsets · ami-mix-holdout,stable-ts,24,41.75%,23.44,31,63,0
+Cross-system subsets · ami-mix-holdout,FunASR,24,3.88%,2.12,0,394,11
+Cross-system subsets · bznsyp,Qwen Ultra,487,99.19%,72.27,0,0,0
+Cross-system subsets · bznsyp,hubert,487,98.97%,71.37,0,0,0
+Cross-system subsets · bznsyp,MFA,487,98.90%,73.45,0,0,0
+Cross-system subsets · bznsyp,Nemotron Ultra V2,487,97.54%,81.63,87,0,0
+Cross-system subsets · bznsyp,Cohere (split),487,97.27%,40.93,0,0,0
+Cross-system subsets · bznsyp,v1,487,97.05%,57.39,87,0,0
+Cross-system subsets · bznsyp,sofa,487,96.28%,32.63,2,0,0
+Cross-system subsets · bznsyp,Qwen3 ForcedAligner 0.6B,487,94.85%,36.75,67,0,0
+Cross-system subsets · bznsyp,Cohere Nano (split),487,94.29%,40.76,0,0,0
+Cross-system subsets · bznsyp,WhisperX,487,83.16%,19.16,0,0,0
+Cross-system subsets · bznsyp,FunASR,487,82.49%,28.60,2,0,0
+Cross-system subsets · bznsyp,stable-ts,487,76.84%,36.49,3,0,0
+Cross-system subsets · bznsyp,ctc,487,5.63%,19.02,0,0,0
+Cross-system subsets · bznsyp,NeMo FA,487,5.63%,19.02,0,0,0
+Cross-system subsets · AliMeeting,Qwen Ultra,11,85.55%,41.56,0,10,0
+Cross-system subsets · AliMeeting,Qwen3 ForcedAligner 0.6B,11,83.30%,33.66,82,3,0
+Cross-system subsets · AliMeeting,Nemotron Ultra V2,11,79.83%,43.33,2,18,0
+Cross-system subsets · AliMeeting,v1,11,79.74%,35.35,2,18,0
+Cross-system subsets · AliMeeting,hubert,11,67.73%,23.08,5,9,0
+Cross-system subsets · AliMeeting,WhisperX,11,60.32%,25.66,0,24,0
+Cross-system subsets · AliMeeting,Cohere (split),11,59.66%,18.53,0,10,0
+Cross-system subsets · AliMeeting,Cohere Nano (split),11,58.82%,19.18,0,21,0
+Cross-system subsets · AliMeeting,stable-ts,11,42.40%,27.02,45,19,0
+Cross-system subsets · AliMeeting,sofa,11,37.24%,17.53,10,44,0
+Cross-system subsets · AliMeeting,MFA,11,32.74%,20.82,653,1,0
+Cross-system subsets · AliMeeting,ctc,11,16.60%,21.67,0,5,0
+Cross-system subsets · AliMeeting,NeMo FA,11,16.60%,21.67,0,5,0
+Cross-system subsets · AliMeeting,FunASR,11,15.01%,6.00,0,218,1
+Conversations and meetings · blind-conversation,WWBE,53,98.51%,75.40,0,0,0
+Conversations and meetings · blind-conversation,Nyra XLS-R,53,98.39%,78.04,0,0,0
+Conversations and meetings · blind-conversation,Nemotron Ultra V2,53,98.28%,72.48,0,0,0
+Conversations and meetings · blind-conversation,Qwen Ultra,53,97.36%,69.55,0,0,0
+Conversations and meetings · blind-conversation,v1,53,97.25%,50.86,0,0,0
+Conversations and meetings · blind-conversation,Cohere (split),53,96.67%,80.33,0,0,0
+Conversations and meetings · blind-conversation,Cohere Nano (split),53,96.44%,82.51,0,0,0
+Conversations and meetings · blind-conversation,Qwen3 ForcedAligner 0.6B,53,89.22%,51.13,68,0,0
+Conversations and meetings · all,Nemotron Ultra V2,141,79.68%,60.47,0,113,0
+Conversations and meetings · all,v1,141,78.78%,48.17,0,120,0
+Conversations and meetings · all,WWBE,141,76.76%,59.25,0,267,0
+Conversations and meetings · all,Cohere (split),141,76.68%,66.12,0,170,0
+Conversations and meetings · all,Cohere Nano (split),141,76.02%,65.86,0,180,0
+Conversations and meetings · all,Nyra XLS-R,141,74.17%,57.06,3,270,0
+Conversations and meetings · all,Qwen Ultra,141,73.50%,52.20,0,275,0
+Conversations and meetings · all,Qwen3 ForcedAligner 0.6B,141,64.57%,41.68,391,301,0
+Conversations and meetings · blind-meeting,Nemotron Ultra V2,88,74.09%,56.86,0,113,0
+Conversations and meetings · blind-meeting,v1,88,73.22%,47.36,0,120,0
+Conversations and meetings · blind-meeting,Cohere (split),88,70.67%,61.85,0,170,0
+Conversations and meetings · blind-meeting,WWBE,88,70.23%,54.39,0,267,0
+Conversations and meetings · blind-meeting,Cohere Nano (split),88,69.88%,60.85,0,180,0
+Conversations and meetings · blind-meeting,Nyra XLS-R,88,66.89%,50.75,3,270,0
+Conversations and meetings · blind-meeting,Qwen Ultra,88,66.33%,46.98,0,275,0
+Conversations and meetings · blind-meeting,Qwen3 ForcedAligner 0.6B,88,57.17%,38.79,323,301,0
+Long utterances · conversation-long,WWBE,386,96.83%,68.94,0,26,0
+Long utterances · conversation-long,Nemotron Ultra V2,386,96.51%,64.68,0,10,0
+Long utterances · conversation-long,Qwen Ultra,386,95.72%,60.88,0,46,0
+Long utterances · conversation-long,Cohere (split),386,94.81%,73.08,0,59,0
+Long utterances · conversation-long,Cohere Nano (split),386,94.53%,73.55,0,89,0
+Long utterances · conversation-long,Nyra XLS-R,386,94.48%,66.80,8,59,0
+Long utterances · conversation-long,Qwen3 ForcedAligner 0.6B,386,83.59%,46.18,1064,278,3
+Long utterances · all,WWBE,386,96.83%,68.94,0,26,0
+Long utterances · all,Nemotron Ultra V2,386,96.51%,64.68,0,10,0
+Long utterances · all,Qwen Ultra,386,95.72%,60.88,0,46,0
+Long utterances · all,Cohere (split),386,94.81%,73.08,0,59,0
+Long utterances · all,Cohere Nano (split),386,94.53%,73.55,0,89,0
+Long utterances · all,Nyra XLS-R,386,94.48%,66.80,8,59,0
+Long utterances · all,Qwen3 ForcedAligner 0.6B,386,83.59%,46.18,1064,278,3
+Extended TIMIT · timit-noncore,WWBE,1152,96.90%,88.88,0,0,0
+Extended TIMIT · timit-noncore,Cohere Nano (split),1152,95.98%,73.87,0,0,0
+Extended TIMIT · timit-noncore,Cohere (split),1152,95.62%,73.43,0,0,0
+Extended TIMIT · timit-noncore,Nemotron Ultra V2,1152,94.98%,71.45,0,0,0
+Extended TIMIT · timit-noncore,Nyra XLS-R,1152,94.93%,70.13,0,0,0
+Extended TIMIT · timit-noncore,Qwen Ultra,1152,93.76%,61.74,0,0,0
+Extended TIMIT · timit-noncore,Qwen3 ForcedAligner 0.6B,1152,88.89%,41.39,219,0,0
+Extended TIMIT · all,WWBE,1152,96.90%,88.88,0,0,0
+Extended TIMIT · all,Cohere Nano (split),1152,95.98%,73.87,0,0,0
+Extended TIMIT · all,Cohere (split),1152,95.62%,73.43,0,0,0
+Extended TIMIT · all,Nemotron Ultra V2,1152,94.98%,71.45,0,0,0
+Extended TIMIT · all,Nyra XLS-R,1152,94.93%,70.13,0,0,0
+Extended TIMIT · all,Qwen Ultra,1152,93.76%,61.74,0,0,0
+Extended TIMIT · all,Qwen3 ForcedAligner 0.6B,1152,88.89%,41.39,219,0,0
+Extended MELI · meli80-en-short,Qwen Ultra,44,87.70%,66.15,0,17,1
+Extended MELI · meli80-en-short,WWBE,44,87.33%,69.19,0,22,1
+Extended MELI · meli80-en-short,Nemotron Ultra V2,44,85.59%,68.88,0,17,1
+Extended MELI · meli80-en-short,v1,44,85.09%,57.33,0,16,1
+Extended MELI · meli80-en-short,Cohere (split),44,84.84%,73.04,0,15,1
+Extended MELI · meli80-en-short,Cohere Nano (split),44,84.60%,73.04,0,15,1
+Extended MELI · meli80-en-short,Nyra XLS-R,44,84.47%,63.91,0,16,1
+Extended MELI · meli80-en-short,Qwen3 ForcedAligner 0.6B,44,80.99%,42.02,30,11,0
+Extended MELI · all,Qwen Ultra,343,89.80%,64.39,0,146,2
+Extended MELI · all,Nemotron Ultra V2,343,88.71%,66.95,7,99,2
+Extended MELI · all,v1,343,88.06%,59.16,7,99,2
+Extended MELI · all,Cohere (split),343,85.51%,52.12,0,178,3
+Extended MELI · all,Cohere Nano (split),343,84.51%,51.84,0,183,2
+Extended MELI · all,Qwen3 ForcedAligner 0.6B,343,77.19%,37.99,710,179,2
+Extended MELI · meli80-en-long,Cohere (split),44,89.90%,75.15,0,4,0
+Extended MELI · meli80-en-long,Cohere Nano (split),44,89.84%,77.01,0,4,0
+Extended MELI · meli80-en-long,Qwen Ultra,44,89.66%,64.45,0,4,0
+Extended MELI · meli80-en-long,WWBE,44,89.17%,69.56,0,4,0
+Extended MELI · meli80-en-long,Nemotron Ultra V2,44,89.11%,67.76,0,4,0
+Extended MELI · meli80-en-long,v1,44,88.32%,56.51,0,3,0
+Extended MELI · meli80-en-long,Nyra XLS-R,44,87.29%,62.72,2,3,0
+Extended MELI · meli80-en-long,Qwen3 ForcedAligner 0.6B,44,85.40%,42.53,41,3,0
+Extended MELI · meli80-en-pause,WWBE,44,84.38%,65.50,0,71,1
+Extended MELI · meli80-en-pause,Qwen Ultra,44,83.89%,60.73,0,77,1
+Extended MELI · meli80-en-pause,Cohere (split),44,83.58%,69.96,0,71,1
+Extended MELI · meli80-en-pause,Cohere Nano (split),44,83.46%,70.33,0,74,1
+Extended MELI · meli80-en-pause,Nemotron Ultra V2,44,83.33%,63.47,0,59,1
+Extended MELI · meli80-en-pause,v1,44,82.47%,54.46,0,59,1
+Extended MELI · meli80-en-pause,Nyra XLS-R,44,82.41%,60.08,3,62,1
+Extended MELI · meli80-en-pause,Qwen3 ForcedAligner 0.6B,44,78.23%,40.53,74,66,1
+Extended MELI · meli80-zh-long,Qwen Ultra,43,95.01%,67.78,0,1,0
+Extended MELI · meli80-zh-long,Nemotron Ultra V2,43,93.11%,69.60,1,2,0
+Extended MELI · meli80-zh-long,v1,43,92.76%,63.37,1,2,0
+Extended MELI · meli80-zh-long,Cohere (split),43,87.53%,41.74,0,2,0
+Extended MELI · meli80-zh-long,Cohere Nano (split),43,86.94%,41.15,0,2,0
+Extended MELI · meli80-zh-long,Qwen3 ForcedAligner 0.6B,43,77.95%,37.13,136,1,0
+Extended MELI · meli80-zh-pause,Nemotron Ultra V2,46,91.81%,67.59,1,8,0
+Extended MELI · meli80-zh-pause,v1,46,90.74%,61.53,1,9,0
+Extended MELI · meli80-zh-pause,Qwen Ultra,46,90.09%,64.06,0,24,0
+Extended MELI · meli80-zh-pause,Cohere (split),46,84.81%,39.44,0,43,1
+Extended MELI · meli80-zh-pause,Cohere Nano (split),46,83.44%,38.46,0,42,0
+Extended MELI · meli80-zh-pause,Qwen3 ForcedAligner 0.6B,46,72.70%,34.46,149,64,1
+Extended MELI · meli80-mixed-pause,Qwen Ultra,46,87.87%,61.58,0,21,0
+Extended MELI · meli80-mixed-pause,Nemotron Ultra V2,46,84.72%,62.84,1,8,0
+Extended MELI · meli80-mixed-pause,v1,46,84.11%,56.32,1,9,0
+Extended MELI · meli80-mixed-pause,Cohere (split),46,79.69%,38.93,0,41,0
+Extended MELI · meli80-mixed-pause,Cohere Nano (split),46,77.86%,37.30,0,43,0
+Extended MELI · meli80-mixed-pause,Qwen3 ForcedAligner 0.6B,46,69.56%,34.99,146,33,0
+Extended MELI · meli80-zh-short,Qwen Ultra,46,93.70%,65.95,0,0,0
+Extended MELI · meli80-zh-short,Nemotron Ultra V2,46,92.89%,68.70,3,0,0
+Extended MELI · meli80-zh-short,v1,46,91.77%,62.65,3,0,0
+Extended MELI · meli80-zh-short,Cohere (split),46,89.33%,43.60,0,0,0
+Extended MELI · meli80-zh-short,Cohere Nano (split),46,86.48%,42.94,0,1,0
+Extended MELI · meli80-zh-short,Qwen3 ForcedAligner 0.6B,46,79.06%,38.13,72,0,0
+Extended MELI · meli80-mixed-short,Qwen Ultra,22,90.04%,65.57,0,0,0
+Extended MELI · meli80-mixed-short,Nemotron Ultra V2,22,88.14%,66.00,0,0,0
+Extended MELI · meli80-mixed-short,v1,22,87.92%,63.56,0,0,0
+Extended MELI · meli80-mixed-short,Cohere Nano (split),22,83.69%,42.16,0,0,0
+Extended MELI · meli80-mixed-short,Cohere (split),22,83.26%,42.27,0,0,0
+Extended MELI · meli80-mixed-short,Qwen3 ForcedAligner 0.6B,22,73.73%,36.76,38,0,0
+Extended MELI · meli80-mixed-long,Qwen Ultra,8,89.04%,65.64,0,2,0
+Extended MELI · meli80-mixed-long,v1,8,87.67%,59.20,1,1,0
+Extended MELI · meli80-mixed-long,Nemotron Ultra V2,8,86.76%,70.97,1,1,0
+Extended MELI · meli80-mixed-long,Cohere (split),8,86.53%,37.67,0,2,0
+Extended MELI · meli80-mixed-long,Cohere Nano (split),8,82.42%,36.30,0,2,0
+Extended MELI · meli80-mixed-long,Qwen3 ForcedAligner 0.6B,8,77.63%,33.10,24,1,0
+Extended MELI · switch-only,Cohere Nano (split),76,30.28%,17.61,0,4,0
+Extended MELI · switch-only,Cohere (split),76,29.58%,19.01,0,5,0
+Extended MELI · switch-only,Qwen Ultra,76,28.17%,24.30,0,4,0
+Extended MELI · switch-only,Nemotron Ultra V2,76,24.65%,23.94,0,2,0
+Extended MELI · switch-only,Qwen3 ForcedAligner 0.6B,76,23.94%,17.52,10,4,0
+Extended MELI · switch-only,v1,76,23.94%,22.89,0,3,0
+Meeting holdout · ami-close-long,Nemotron Ultra V2,22,77.44%,60.61,0,59,0
+Meeting holdout · ami-close-long,Cohere (split),22,75.51%,69.17,0,78,0
+Meeting holdout · ami-close-long,Cohere Nano (split),22,74.36%,68.17,0,81,0
+Meeting holdout · ami-close-long,Qwen Ultra,22,72.58%,53.73,0,157,1
+Meeting holdout · ami-close-long,Qwen3 ForcedAligner 0.6B,22,66.03%,43.37,189,167,1
+Meeting holdout · all,Nemotron Ultra V2,44,75.99%,58.64,0,188,0
+Meeting holdout · all,Cohere (split),44,73.37%,66.84,0,227,0
+Meeting holdout · all,Cohere Nano (split),44,72.58%,65.75,0,237,0
+Meeting holdout · all,Qwen Ultra,44,67.56%,49.70,0,543,2
+Meeting holdout · all,Qwen3 ForcedAligner 0.6B,44,59.61%,39.80,556,508,1
+Meeting holdout · ami-mix-long,Nemotron Ultra V2,22,74.55%,56.67,0,129,0
+Meeting holdout · ami-mix-long,Cohere (split),22,71.24%,64.51,0,149,0
+Meeting holdout · ami-mix-long,Cohere Nano (split),22,70.79%,63.32,0,156,0
+Meeting holdout · ami-mix-long,Qwen Ultra,22,62.54%,45.67,0,386,1
+Meeting holdout · ami-mix-long,Qwen3 ForcedAligner 0.6B,22,53.18%,36.11,367,341,0
+Concatenated holdout · join-en,Nemotron Ultra V2,6,95.64%,73.64,0,0,0
+Concatenated holdout · join-en,Qwen Ultra,6,93.57%,65.63,0,0,0
+Concatenated holdout · join-en,Qwen3 ForcedAligner 0.6B,6,88.13%,44.65,15,0,0
+Concatenated holdout · all,Nemotron Ultra V2,15,94.89%,71.61,18,3,0
+Concatenated holdout · all,Qwen Ultra,15,94.62%,63.16,0,1,0
+Concatenated holdout · all,Qwen3 ForcedAligner 0.6B,15,89.01%,39.74,45,1,0
+Concatenated holdout · join-zh,Qwen Ultra,6,99.43%,72.06,0,0,0
+Concatenated holdout · join-zh,Nemotron Ultra V2,6,97.92%,81.84,16,1,0
+Concatenated holdout · join-zh,Qwen3 ForcedAligner 0.6B,6,94.63%,39.68,15,0,0
+Concatenated holdout · join-mixed,Nemotron Ultra V2,3,87.02%,45.83,2,2,0
+Concatenated holdout · join-mixed,Qwen Ultra,3,85.42%,39.58,0,1,0
+Concatenated holdout · join-mixed,Qwen3 ForcedAligner 0.6B,3,77.72%,32.60,15,1,0
+Spontaneous speech and meetings · oral,WWBE,102,97.15%,86.76,0,16,0
+Spontaneous speech and meetings · oral,Nemotron Ultra V2,102,96.49%,81.91,0,5,0
+Spontaneous speech and meetings · oral,v1,102,96.37%,67.33,0,6,0
+Spontaneous speech and meetings · oral,Qwen Ultra,102,95.26%,73.97,0,19,0
+Spontaneous speech and meetings · oral,Cohere (split),102,94.36%,74.23,0,24,0
+Spontaneous speech and meetings · oral,Nyra XLS-R,102,94.19%,70.87,5,14,0
+Spontaneous speech and meetings · oral,Cohere Nano (split),102,93.62%,73.90,0,24,0
+Spontaneous speech and meetings · oral,Qwen3 ForcedAligner 0.6B,102,86.79%,43.07,317,62,0
+Spontaneous speech and meetings · all,WWBE,129,93.93%,82.89,0,104,0
+Spontaneous speech and meetings · all,Nemotron Ultra V2,129,93.54%,78.45,0,50,0
+Spontaneous speech and meetings · all,v1,129,93.29%,64.58,0,56,0
+Spontaneous speech and meetings · all,Qwen Ultra,129,91.40%,70.60,0,114,0
+Spontaneous speech and meetings · all,Cohere (split),129,91.04%,72.32,0,89,0
+Spontaneous speech and meetings · all,Nyra XLS-R,129,90.89%,68.31,6,92,0
+Spontaneous speech and meetings · all,Cohere Nano (split),129,90.50%,71.92,0,93,0
+Spontaneous speech and meetings · all,Qwen3 ForcedAligner 0.6B,129,82.90%,42.41,413,160,0
+Spontaneous speech and meetings · meeting,Nemotron Ultra V2,27,72.39%,53.63,0,45,0
+Spontaneous speech and meetings · meeting,v1,27,71.18%,44.88,0,50,0
+Spontaneous speech and meetings · meeting,WWBE,27,70.85%,55.12,0,88,0
+Spontaneous speech and meetings · meeting,Cohere Nano (split),27,68.10%,57.65,0,69,0
+Spontaneous speech and meetings · meeting,Cohere (split),27,67.22%,58.64,0,65,0
+Spontaneous speech and meetings · meeting,Nyra XLS-R,27,67.22%,49.92,1,78,0
+Spontaneous speech and meetings · meeting,Qwen Ultra,27,63.70%,46.42,0,95,0
+Spontaneous speech and meetings · meeting,Qwen3 ForcedAligner 0.6B,27,55.01%,37.52,96,98,0
+Additional corpora · other-silver-zh,Qwen3 ForcedAligner 0.6B,145,96.38%,25.62,28,0,0
+Additional corpora · other-silver-zh,Qwen Ultra,145,95.97%,44.75,0,0,0
+Additional corpora · other-silver-zh,Nemotron Ultra V2,145,92.01%,53.35,6,0,0
+Additional corpora · other-silver-zh,Cohere Nano (split),145,89.11%,23.54,0,0,0
+Additional corpora · other-silver-zh,Cohere (split),145,88.96%,23.16,0,0,0
+Additional corpora · all,Qwen Ultra,692,94.21%,53.97,0,12,0
+Additional corpora · all,Nemotron Ultra V2,692,92.99%,59.12,100,2,0
+Additional corpora · all,Cohere (split),692,90.74%,40.85,0,10,0
+Additional corpora · all,Cohere Nano (split),692,90.17%,40.76,0,7,0
+Additional corpora · all,Qwen3 ForcedAligner 0.6B,692,89.81%,36.10,263,9,0
+Additional corpora · other-silver-en,Cohere Nano (split),156,93.89%,51.57,0,2,0
+Additional corpora · other-silver-en,Cohere (split),156,93.56%,51.28,0,2,0
+Additional corpora · other-silver-en,Qwen3 ForcedAligner 0.6B,156,92.50%,55.46,89,0,0
+Additional corpora · other-silver-en,Qwen Ultra,156,90.92%,52.34,0,5,0
+Additional corpora · other-silver-en,Nemotron Ultra V2,156,89.68%,46.54,58,0,0
+Additional corpora · other-silver-mixed,Qwen3 ForcedAligner 0.6B,104,94.57%,27.34,33,0,0
+Additional corpora · other-silver-mixed,Qwen Ultra,104,91.90%,37.74,0,3,0
+Additional corpora · other-silver-mixed,Nemotron Ultra V2,104,89.55%,41.15,2,1,0
+Additional corpora · other-silver-mixed,Cohere Nano (split),104,85.03%,24.22,0,4,0
+Additional corpora · other-silver-mixed,Cohere (split),104,84.40%,24.38,0,4,0
+Additional corpora · other-l2-en,Nemotron Ultra V2,38,96.74%,80.30,0,0,0
+Additional corpora · other-l2-en,Qwen Ultra,38,95.65%,75.41,0,0,0
+Additional corpora · other-l2-en,Cohere (split),38,89.67%,65.08,0,0,0
+Additional corpora · other-l2-en,Cohere Nano (split),38,88.86%,65.08,0,0,0
+Additional corpora · other-l2-en,Qwen3 ForcedAligner 0.6B,38,73.10%,41.50,18,0,0
+Additional corpora · other-tsh-zh,Qwen Ultra,160,96.91%,60.48,0,0,0
+Additional corpora · other-tsh-zh,Nemotron Ultra V2,160,96.74%,71.02,26,0,0
+Additional corpora · other-tsh-zh,Cohere (split),160,93.59%,39.63,0,2,0
+Additional corpora · other-tsh-zh,Cohere Nano (split),160,90.93%,38.99,0,1,0
+Additional corpora · other-tsh-zh,Qwen3 ForcedAligner 0.6B,160,85.71%,30.88,6,0,0
+Additional corpora · other-bilingual-mixed,Qwen Ultra,38,97.14%,66.41,0,0,0
+Additional corpora · other-bilingual-mixed,Nemotron Ultra V2,38,96.28%,74.95,8,0,0
+Additional corpora · other-bilingual-mixed,Cohere (split),38,91.51%,43.80,0,0,0
+Additional corpora · other-bilingual-mixed,Cohere Nano (split),38,88.93%,42.94,0,0,0
+Additional corpora · other-bilingual-mixed,Qwen3 ForcedAligner 0.6B,38,83.78%,36.21,8,0,0
+Additional corpora · other-buckeye-en-en,Nemotron Ultra V2,51,95.12%,79.18,0,1,0
+Additional corpora · other-buckeye-en-en,Qwen Ultra,51,92.62%,70.72,0,4,0
+Additional corpora · other-buckeye-en-en,Cohere Nano (split),51,92.55%,73.02,0,0,0
+Additional corpora · other-buckeye-en-en,Cohere (split),51,92.13%,72.95,0,2,0
+Additional corpora · other-buckeye-en-en,Qwen3 ForcedAligner 0.6B,51,82.59%,41.99,81,9,0
+Noise and low volume · clean-mix-splice,Qwen Ultra,38,97.14%,66.51,0,0,0
+Noise and low volume · clean-mix-splice,Nemotron Ultra V2,38,96.28%,74.95,8,0,0
+Noise and low volume · clean-mix-splice,Cohere (split),38,91.41%,43.70,0,1,0
+Noise and low volume · clean-mix-splice,Cohere Nano (split),38,88.93%,43.03,0,0,0
+Noise and low volume · clean-mix-splice,Qwen3 ForcedAligner 0.6B,38,83.78%,36.21,8,0,0
+Noise and low volume · all,Nemotron Ultra V2,762,92.67%,66.93,120,29,0
+Noise and low volume · all,Qwen Ultra,762,91.67%,59.67,0,137,0
+Noise and low volume · all,Cohere (split),762,91.44%,53.29,0,160,3
+Noise and low volume · all,Cohere Nano (split),762,88.33%,52.12,0,230,4
+Noise and low volume · all,Qwen3 ForcedAligner 0.6B,762,80.34%,36.60,781,214,1
+Noise and low volume · tel-42dB-mix-splice,Nemotron Ultra V2,38,91.13%,63.17,8,0,0
+Noise and low volume · tel-42dB-mix-splice,Cohere (split),38,90.17%,43.37,0,0,0
+Noise and low volume · tel-42dB-mix-splice,Qwen Ultra,38,89.03%,53.44,0,0,0
+Noise and low volume · tel-42dB-mix-splice,Cohere Nano (split),38,86.07%,41.70,0,0,0
+Noise and low volume · tel-42dB-mix-splice,Qwen3 ForcedAligner 0.6B,38,79.87%,35.10,8,0,0
+Noise and low volume · speech10-mix-splice,Cohere (split),38,83.02%,38.17,0,1,0
+Noise and low volume · speech10-mix-splice,Nemotron Ultra V2,38,82.82%,55.56,8,0,0
+Noise and low volume · speech10-mix-splice,Qwen Ultra,38,82.16%,48.62,0,1,0
+Noise and low volume · speech10-mix-splice,Cohere Nano (split),38,78.82%,35.97,0,3,0
+Noise and low volume · speech10-mix-splice,Qwen3 ForcedAligner 0.6B,38,65.46%,28.66,44,2,0
+Noise and low volume · clean-read-en,WWBE,56,97.13%,87.86,0,0,0
+Noise and low volume · clean-read-en,Cohere Nano (split),56,96.69%,75.28,0,0,0
+Noise and low volume · clean-read-en,Cohere (split),56,96.25%,74.17,0,0,0
+Noise and low volume · clean-read-en,Nyra XLS-R,56,95.81%,71.30,0,0,0
+Noise and low volume · clean-read-en,Nemotron Ultra V2,56,94.92%,69.09,0,0,0
+Noise and low volume · clean-read-en,Qwen Ultra,56,94.26%,58.61,0,0,0
+Noise and low volume · clean-read-en,Qwen3 ForcedAligner 0.6B,56,86.98%,40.77,18,0,0
+Noise and low volume · tel-42dB-read-en,WWBE,56,97.35%,87.42,0,0,0
+Noise and low volume · tel-42dB-read-en,Cohere (split),56,96.47%,74.61,0,0,0
+Noise and low volume · tel-42dB-read-en,Cohere Nano (split),56,96.03%,76.93,0,0,0
+Noise and low volume · tel-42dB-read-en,Nemotron Ultra V2,56,95.58%,67.11,0,0,0
+Noise and low volume · tel-42dB-read-en,Nyra XLS-R,56,95.36%,70.09,0,0,0
+Noise and low volume · tel-42dB-read-en,Qwen Ultra,56,86.53%,52.43,0,0,0
+Noise and low volume · tel-42dB-read-en,Qwen3 ForcedAligner 0.6B,56,77.70%,37.51,13,0,0
+Noise and low volume · speech10-read-en,WWBE,56,97.13%,82.89,0,0,0
+Noise and low volume · speech10-read-en,Cohere (split),56,93.38%,73.07,0,0,0
+Noise and low volume · speech10-read-en,Cohere Nano (split),56,92.94%,72.74,0,0,0
+Noise and low volume · speech10-read-en,Nemotron Ultra V2,56,91.17%,61.81,0,0,0
+Noise and low volume · speech10-read-en,Nyra XLS-R,56,89.84%,68.54,0,0,0
+Noise and low volume · speech10-read-en,Qwen Ultra,56,88.96%,54.41,0,0,0
+Noise and low volume · speech10-read-en,Qwen3 ForcedAligner 0.6B,56,81.24%,37.84,18,0,0
+Noise and low volume · clean-conversation-en,WWBE,52,96.77%,69.37,0,4,0
+Noise and low volume · clean-conversation-en,Nemotron Ultra V2,52,96.21%,65.30,0,1,0
+Noise and low volume · clean-conversation-en,Qwen Ultra,52,95.00%,60.98,0,11,0
+Noise and low volume · clean-conversation-en,Cohere (split),52,94.65%,72.47,0,8,0
+Noise and low volume · clean-conversation-en,Cohere Nano (split),52,94.55%,73.28,0,12,0
+Noise and low volume · clean-conversation-en,Nyra XLS-R,52,94.50%,65.72,2,10,0
+Noise and low volume · clean-conversation-en,Qwen3 ForcedAligner 0.6B,52,82.47%,45.02,153,41,0
+Noise and low volume · tel-42dB-conversation-en,WWBE,52,96.57%,68.99,0,5,0
+Noise and low volume · tel-42dB-conversation-en,Nemotron Ultra V2,52,96.41%,65.35,0,1,0
+Noise and low volume · tel-42dB-conversation-en,Cohere (split),52,95.20%,71.74,0,9,0
+Noise and low volume · tel-42dB-conversation-en,Cohere Nano (split),52,94.60%,72.45,0,9,0
+Noise and low volume · tel-42dB-conversation-en,Qwen Ultra,52,93.38%,57.05,0,11,0
+Noise and low volume · tel-42dB-conversation-en,Nyra XLS-R,52,93.03%,64.75,5,13,0
+Noise and low volume · tel-42dB-conversation-en,Qwen3 ForcedAligner 0.6B,52,78.59%,42.73,148,37,0
+Noise and low volume · speech10-conversation-en,WWBE,52,95.25%,66.57,0,6,0
+Noise and low volume · speech10-conversation-en,Nemotron Ultra V2,52,83.89%,50.63,0,27,0
+Noise and low volume · speech10-conversation-en,Nyra XLS-R,52,81.77%,56.08,1,91,2
+Noise and low volume · speech10-conversation-en,Cohere (split),52,74.24%,56.31,0,141,3
+Noise and low volume · speech10-conversation-en,Qwen Ultra,52,72.22%,43.61,0,114,0
+Noise and low volume · speech10-conversation-en,Cohere Nano (split),52,69.90%,52.88,0,206,4
+Noise and low volume · speech10-conversation-en,Qwen3 ForcedAligner 0.6B,52,55.45%,32.69,341,134,1
+Noise and low volume · clean-read-zh,Qwen Ultra,108,99.25%,71.76,0,0,0
+Noise and low volume · clean-read-zh,Cohere (split),108,96.76%,40.40,0,0,0
+Noise and low volume · clean-read-zh,Nemotron Ultra V2,108,95.79%,79.79,32,0,0
+Noise and low volume · clean-read-zh,Qwen3 ForcedAligner 0.6B,108,94.34%,36.78,13,0,0
+Noise and low volume · clean-read-zh,Cohere Nano (split),108,91.10%,38.65,0,0,0
+Noise and low volume · tel-42dB-read-zh,Qwen Ultra,108,99.35%,70.12,0,0,0
+Noise and low volume · tel-42dB-read-zh,Cohere (split),108,96.06%,41.10,0,0,0
+Noise and low volume · tel-42dB-read-zh,Nemotron Ultra V2,108,95.74%,76.14,32,0,0
+Noise and low volume · tel-42dB-read-zh,Qwen3 ForcedAligner 0.6B,108,93.04%,36.16,13,0,0
+Noise and low volume · tel-42dB-read-zh,Cohere Nano (split),108,91.59%,38.84,0,0,0
+Noise and low volume · speech10-read-zh,Qwen Ultra,108,96.87%,64.91,0,0,0
+Noise and low volume · speech10-read-zh,Cohere (split),108,95.04%,39.40,0,0,0
+Noise and low volume · speech10-read-zh,Nemotron Ultra V2,108,91.53%,70.59,32,0,0
+Noise and low volume · speech10-read-zh,Cohere Nano (split),108,89.91%,37.19,0,0,0
+Noise and low volume · speech10-read-zh,Qwen3 ForcedAligner 0.6B,108,85.38%,29.64,4,0,0
+TIMIT core · timit-reverb,WWBE,192,97.26%,86.02,0,0,0
+TIMIT core · timit-reverb,Cohere Nano (split),192,96.24%,71.08,0,0,0
+TIMIT core · timit-reverb,Cohere (split),192,95.73%,69.17,0,0,0
+TIMIT core · timit-reverb,Nyra XLS-R,192,94.97%,69.59,0,0,0
+TIMIT core · timit-reverb,Nemotron Ultra V2,192,92.61%,63.60,0,0,0
+TIMIT core · timit-reverb,Qwen Ultra,192,91.02%,52.96,0,0,0
+TIMIT core · timit-reverb,Qwen3 ForcedAligner 0.6B,192,85.73%,39.38,50,0,0
+TIMIT core · all,WWBE,768,96.97%,86.55,0,0,0
+TIMIT core · all,Cohere Nano (split),768,95.49%,72.82,0,0,0
+TIMIT core · all,Cohere (split),768,95.46%,72.49,0,0,0
+TIMIT core · all,Nyra XLS-R,768,93.23%,68.92,2,0,0
+TIMIT core · all,Nemotron Ultra V2,768,92.40%,67.87,0,0,0
+TIMIT core · all,Qwen Ultra,768,91.10%,57.58,0,0,0
+TIMIT core · all,Qwen3 ForcedAligner 0.6B,768,81.35%,38.36,253,0,0
+TIMIT core · timit-noise,WWBE,192,96.43%,86.81,0,0,0
+TIMIT core · timit-noise,Cohere Nano (split),192,95.73%,73.85,0,0,0
+TIMIT core · timit-noise,Cohere (split),192,95.67%,73.15,0,0,0
+TIMIT core · timit-noise,Nyra XLS-R,192,93.25%,68.57,0,0,0
+TIMIT core · timit-noise,Nemotron Ultra V2,192,92.55%,69.62,0,0,0
+TIMIT core · timit-noise,Qwen Ultra,192,90.13%,57.20,0,0,0
+TIMIT core · timit-noise,Qwen3 ForcedAligner 0.6B,192,78.28%,37.55,77,0,0
+TIMIT core · timit-music,WWBE,192,96.81%,88.09,0,0,0
+TIMIT core · timit-music,Cohere Nano (split),192,95.29%,73.63,0,0,0
+TIMIT core · timit-music,Cohere (split),192,95.29%,74.52,0,0,0
+TIMIT core · timit-music,Nyra XLS-R,192,93.12%,69.54,1,0,0
+TIMIT core · timit-music,Nemotron Ultra V2,192,92.04%,70.61,0,0,0
+TIMIT core · timit-music,Qwen Ultra,192,91.78%,60.76,0,0,0
+TIMIT core · timit-music,Qwen3 ForcedAligner 0.6B,192,80.19%,38.26,61,0,0
+TIMIT core · timit-babble,WWBE,192,97.39%,85.25,0,0,0
+TIMIT core · timit-babble,Cohere (split),192,95.16%,73.12,0,0,0
+TIMIT core · timit-babble,Cohere Nano (split),192,94.71%,72.71,0,0,0
+TIMIT core · timit-babble,Nemotron Ultra V2,192,92.42%,67.67,0,0,0
+TIMIT core · timit-babble,Nyra XLS-R,192,91.59%,67.98,1,0,0
+TIMIT core · timit-babble,Qwen Ultra,192,91.47%,59.40,0,0,0
+TIMIT core · timit-babble,Qwen3 ForcedAligner 0.6B,192,81.21%,38.24,65,0,0
+TIMIT development · timit-reverb,WWBE,400,96.73%,85.02,0,0,0
+TIMIT development · timit-reverb,Cohere Nano (split),400,95.95%,70.40,0,0,0
+TIMIT development · timit-reverb,Cohere (split),400,95.64%,69.92,0,0,0
+TIMIT development · timit-reverb,Nyra XLS-R,400,94.47%,67.96,0,0,0
+TIMIT development · timit-reverb,Nemotron Ultra V2,400,91.63%,61.83,0,0,0
+TIMIT development · timit-reverb,Qwen Ultra,400,91.08%,52.50,0,0,0
+TIMIT development · timit-reverb,Qwen3 ForcedAligner 0.6B,400,84.62%,39.49,97,0,0
+TIMIT development · all,WWBE,1600,96.56%,86.00,0,0,0
+TIMIT development · all,Cohere Nano (split),1600,95.52%,72.42,0,0,0
+TIMIT development · all,Cohere (split),1600,95.35%,72.24,0,0,0
+TIMIT development · all,Nyra XLS-R,1600,92.70%,68.38,2,0,0
+TIMIT development · all,Nemotron Ultra V2,1600,91.70%,66.11,0,0,0
+TIMIT development · all,Qwen Ultra,1600,90.83%,57.15,0,0,0
+TIMIT development · all,Qwen3 ForcedAligner 0.6B,1600,81.52%,38.54,464,1,0
+TIMIT development · timit-noise,WWBE,400,96.39%,86.75,0,0,0
+TIMIT development · timit-noise,Cohere Nano (split),400,95.52%,72.95,0,0,0
+TIMIT development · timit-noise,Cohere (split),400,95.40%,73.01,0,0,0
+TIMIT development · timit-noise,Nyra XLS-R,400,92.50%,68.61,0,0,0
+TIMIT development · timit-noise,Nemotron Ultra V2,400,92.16%,67.87,0,0,0
+TIMIT development · timit-noise,Qwen Ultra,400,89.59%,57.32,0,0,0
+TIMIT development · timit-noise,Qwen3 ForcedAligner 0.6B,400,78.84%,37.61,135,1,0
+TIMIT development · timit-music,WWBE,400,96.51%,87.51,0,0,0
+TIMIT development · timit-music,Cohere Nano (split),400,95.68%,73.95,0,0,0
+TIMIT development · timit-music,Cohere (split),400,95.52%,73.42,0,0,0
+TIMIT development · timit-music,Nyra XLS-R,400,92.53%,68.86,1,0,0
+TIMIT development · timit-music,Nemotron Ultra V2,400,92.00%,68.87,0,0,0
+TIMIT development · timit-music,Qwen Ultra,400,91.72%,60.33,0,0,0
+TIMIT development · timit-music,Qwen3 ForcedAligner 0.6B,400,80.91%,38.66,110,0,0
+TIMIT development · timit-babble,WWBE,400,96.60%,84.73,0,0,0
+TIMIT development · timit-babble,Cohere Nano (split),400,94.94%,72.41,0,0,0
+TIMIT development · timit-babble,Cohere (split),400,94.84%,72.61,0,0,0
+TIMIT development · timit-babble,Nyra XLS-R,400,91.32%,68.09,1,0,0
+TIMIT development · timit-babble,Nemotron Ultra V2,400,91.01%,65.87,0,0,0
+TIMIT development · timit-babble,Qwen Ultra,400,90.92%,58.45,0,0,0
+TIMIT development · timit-babble,Qwen3 ForcedAligner 0.6B,400,81.72%,38.40,122,0,0
+Reconstructed Buckeye · buckeye-rebuilt,Nyra XLS-R,4379,98.89%,76.63,6,0,0
+Reconstructed Buckeye · buckeye-rebuilt,WWBE,4379,98.78%,77.41,1,1,0
+Reconstructed Buckeye · buckeye-rebuilt,Qwen Ultra,4379,98.54%,72.61,0,0,0
+Reconstructed Buckeye · buckeye-rebuilt,Nemotron Ultra V2,4379,98.33%,76.72,0,0,0
+Reconstructed Buckeye · buckeye-rebuilt,Cohere Nano (split),4379,96.25%,84.02,0,0,0
+Reconstructed Buckeye · buckeye-rebuilt,Cohere (split),4379,94.82%,80.49,0,0,0
+Reconstructed Buckeye · buckeye-rebuilt,Qwen3 ForcedAligner 0.6B,4379,89.33%,54.79,2019,0,0
+Reconstructed Buckeye · all,Nyra XLS-R,4379,98.89%,76.63,6,0,0
+Reconstructed Buckeye · all,WWBE,4379,98.78%,77.41,1,1,0
+Reconstructed Buckeye · all,Qwen Ultra,4379,98.54%,72.61,0,0,0
+Reconstructed Buckeye · all,Nemotron Ultra V2,4379,98.33%,76.72,0,0,0
+Reconstructed Buckeye · all,Cohere Nano (split),4379,96.25%,84.02,0,0,0
+Reconstructed Buckeye · all,Cohere (split),4379,94.82%,80.49,0,0,0
+Reconstructed Buckeye · all,Qwen3 ForcedAligner 0.6B,4379,89.33%,54.79,2019,0,0
+Reconstructed Buckeye with noise · rebuild-reverb,WWBE,4379,98.60%,79.98,1,0,0
+Reconstructed Buckeye with noise · rebuild-reverb,Nemotron Ultra V2,4379,97.90%,79.20,0,0,0
+Reconstructed Buckeye with noise · rebuild-reverb,Qwen Ultra,4379,97.12%,69.48,0,0,0
+Reconstructed Buckeye with noise · rebuild-reverb,Cohere Nano (split),4379,96.03%,82.62,0,0,0
+Reconstructed Buckeye with noise · rebuild-reverb,Cohere (split),4379,95.31%,80.02,0,0,0
+Reconstructed Buckeye with noise · rebuild-reverb,Qwen3 ForcedAligner 0.6B,4379,85.61%,53.79,2457,0,0
+Reconstructed Buckeye with noise · all,WWBE,17516,98.54%,76.94,4,1,0
+Reconstructed Buckeye with noise · all,Nemotron Ultra V2,17516,97.34%,75.46,0,0,0
+Reconstructed Buckeye with noise · all,Qwen Ultra,17516,96.42%,67.72,0,0,0
+Reconstructed Buckeye with noise · all,Cohere Nano (split),17516,95.52%,81.83,0,0,0
+Reconstructed Buckeye with noise · all,Cohere (split),17516,94.20%,78.35,0,0,0
+Reconstructed Buckeye with noise · all,Qwen3 ForcedAligner 0.6B,17516,83.77%,51.77,9630,1,0
+Reconstructed Buckeye with noise · rebuild-noise,WWBE,4379,98.48%,76.16,1,0,0
+Reconstructed Buckeye with noise · rebuild-noise,Nemotron Ultra V2,4379,97.02%,73.95,0,0,0
+Reconstructed Buckeye with noise · rebuild-noise,Qwen Ultra,4379,95.68%,66.72,0,0,0
+Reconstructed Buckeye with noise · rebuild-noise,Cohere Nano (split),4379,95.42%,81.73,0,0,0
+Reconstructed Buckeye with noise · rebuild-noise,Cohere (split),4379,93.87%,77.73,0,0,0
+Reconstructed Buckeye with noise · rebuild-noise,Qwen3 ForcedAligner 0.6B,4379,80.35%,49.45,2710,1,0
+Reconstructed Buckeye with noise · rebuild-music,WWBE,4379,98.64%,76.13,1,1,0
+Reconstructed Buckeye with noise · rebuild-music,Nemotron Ultra V2,4379,97.88%,75.63,0,0,0
+Reconstructed Buckeye with noise · rebuild-music,Qwen Ultra,4379,97.19%,68.94,0,0,0
+Reconstructed Buckeye with noise · rebuild-music,Cohere Nano (split),4379,95.70%,82.60,0,0,0
+Reconstructed Buckeye with noise · rebuild-music,Cohere (split),4379,94.35%,79.08,0,0,0
+Reconstructed Buckeye with noise · rebuild-music,Qwen3 ForcedAligner 0.6B,4379,85.03%,52.30,2193,0,0
+Reconstructed Buckeye with noise · rebuild-babble,WWBE,4379,98.41%,75.49,1,0,0
+Reconstructed Buckeye with noise · rebuild-babble,Nemotron Ultra V2,4379,96.55%,73.06,0,0,0
+Reconstructed Buckeye with noise · rebuild-babble,Qwen Ultra,4379,95.68%,65.73,0,0,0
+Reconstructed Buckeye with noise · rebuild-babble,Cohere Nano (split),4379,94.93%,80.39,0,0,0
+Reconstructed Buckeye with noise · rebuild-babble,Cohere (split),4379,93.27%,76.57,0,0,0
+Reconstructed Buckeye with noise · rebuild-babble,Qwen3 ForcedAligner 0.6B,4379,84.06%,51.52,2270,0,0
+BZNSYP · bznsyp,Qwen Ultra,9776,98.98%,71.39,0,0,0
+BZNSYP · bznsyp,Cohere (split),9776,96.97%,42.00,0,0,0
+BZNSYP · bznsyp,Nemotron Ultra V2,9776,96.35%,79.60,2322,0,0
+BZNSYP · bznsyp,Qwen3 ForcedAligner 0.6B,9776,94.71%,37.84,1359,0,0
+BZNSYP · bznsyp,Cohere Nano (split),9776,93.42%,41.42,0,0,0
+BZNSYP · all,Qwen Ultra,9776,98.98%,71.39,0,0,0
+BZNSYP · all,Cohere (split),9776,96.97%,42.00,0,0,0
+BZNSYP · all,Nemotron Ultra V2,9776,96.35%,79.60,2322,0,0
+BZNSYP · all,Qwen3 ForcedAligner 0.6B,9776,94.71%,37.84,1359,0,0
+BZNSYP · all,Cohere Nano (split),9776,93.42%,41.42,0,0,0
+Open model comparison · all · 735 clips,Cohere 2B (preserved tokens),735,89.20%,63.66,0,151,—
+Open model comparison · all · 735 clips,Cohere Nano 450M (preserved tokens),735,88.13%,63.20,0,165,—
+Open model comparison · all · 735 clips,Zyphra FuseAlign 60k,735,86.84%,54.64,151,142,—
+Open model comparison · all · 735 clips,Cohere Transcribe 2B,735,86.11%,63.36,483,141,—
+Open model comparison · all · 735 clips,Cohere Nano 450M,735,85.48%,63.07,483,163,—
+Open model comparison · all · 735 clips,Qwen3-ForcedAligner 0.6B,735,80.51%,40.70,897,288,—
+Open model comparison · en · 530 clips,Cohere Transcribe 2B,530,89.43%,71.79,0,115,—
+Open model comparison · en · 530 clips,Cohere 2B (preserved tokens),530,89.43%,71.79,0,115,—
+Open model comparison · en · 530 clips,Cohere Nano 450M,530,88.92%,71.42,0,136,—
+Open model comparison · en · 530 clips,Cohere Nano 450M (preserved tokens),530,88.92%,71.42,0,136,—
+Open model comparison · en · 530 clips,Zyphra FuseAlign 60k,530,88.68%,52.21,54,117,—
+Open model comparison · en · 530 clips,Nyra WavLM EN,530,86.54%,66.57,0,191,—
+Open model comparison · en · 530 clips,Qwen3-ForcedAligner 0.6B,530,80.47%,42.33,654,253,—
+Open model comparison · en · 530 clips,Meta MMS-FA,530,72.14%,31.36,0,392,—
+Open model comparison · en · 530 clips,PocketSphinx CPU +28 words,530,71.87%,59.85,723,674,—
+Open model comparison · meli · 164 clips,Cohere 2B (preserved tokens),164,84.09%,50.36,0,49,—
+Open model comparison · meli · 164 clips,Cohere Nano 450M (preserved tokens),164,82.43%,49.57,0,42,—
+Open model comparison · meli · 164 clips,Cohere Transcribe 2B,164,80.89%,49.86,141,39,—
+Open model comparison · meli · 164 clips,Zyphra FuseAlign 60k,164,80.63%,52.35,89,37,—
+Open model comparison · meli · 164 clips,Cohere Nano 450M,164,79.26%,49.07,141,40,—
+Open model comparison · meli · 164 clips,Qwen3-ForcedAligner 0.6B,164,74.88%,38.61,259,47,—
+Open model comparison · mixed · 39 clips,Cohere 2B (preserved tokens),39,78.01%,36.19,0,20,—
+Open model comparison · mixed · 39 clips,Cohere Nano 450M (preserved tokens),39,74.95%,34.66,0,18,—
+Open model comparison · mixed · 39 clips,Cohere Transcribe 2B,39,74.36%,34.93,47,18,—
+Open model comparison · mixed · 39 clips,Zyphra FuseAlign 60k,39,73.08%,49.85,28,16,—
+Open model comparison · mixed · 39 clips,Cohere Nano 450M,39,71.40%,33.72,47,21,—
+Open model comparison · mixed · 39 clips,Qwen3-ForcedAligner 0.6B,39,67.16%,31.77,92,22,—
+Open model comparison · zh · 166 clips,Cohere 2B (preserved tokens),166,92.19%,42.48,0,16,—
+Open model comparison · zh · 166 clips,Cohere Nano 450M (preserved tokens),166,89.70%,42.09,0,11,—
+Open model comparison · zh · 166 clips,Qwen3-ForcedAligner 0.6B,166,85.22%,37.61,151,13,—
+Open model comparison · zh · 166 clips,Zyphra FuseAlign 60k,166,84.62%,65.47,69,9,—
+Open model comparison · zh · 166 clips,Cohere Transcribe 2B,166,77.68%,39.41,436,8,—
+Open model comparison · zh · 166 clips,Cohere Nano 450M,166,77.38%,39.77,436,6,—
+Open model comparison · ami · 40 clips,Zyphra FuseAlign 60k,40,78.69%,56.38,13,53,—
+Open model comparison · ami · 40 clips,Cohere Transcribe 2B,40,76.15%,66.34,0,47,—
+Open model comparison · ami · 40 clips,Cohere 2B (preserved tokens),40,76.15%,66.34,0,47,—
+Open model comparison · ami · 40 clips,Nyra WavLM EN,40,75.96%,64.42,0,69,—
+Open model comparison · ami · 40 clips,Cohere Nano 450M,40,75.76%,65.30,0,50,—
+Open model comparison · ami · 40 clips,Cohere Nano 450M (preserved tokens),40,75.76%,65.30,0,50,—
+Open model comparison · ami · 40 clips,Qwen3-ForcedAligner 0.6B,40,63.09%,39.86,138,103,—
+Open model comparison · ami · 40 clips,Meta MMS-FA,40,58.87%,27.00,0,91,—
+Open model comparison · ami · 40 clips,PocketSphinx CPU +28 words,40,49.32%,50.02,349,171,—
+Open model comparison · long · 196 clips,Cohere 2B (preserved tokens),196,87.42%,67.16,0,111,—
+Open model comparison · long · 196 clips,Cohere Transcribe 2B,196,87.02%,67.20,51,107,—
+Open model comparison · long · 196 clips,Cohere Nano 450M (preserved tokens),196,86.83%,66.74,0,126,—
+Open model comparison · long · 196 clips,Cohere Nano 450M,196,86.47%,66.79,51,128,—
+Open model comparison · long · 196 clips,Zyphra FuseAlign 60k,196,85.90%,50.64,74,108,—
+Open model comparison · long · 196 clips,Qwen3-ForcedAligner 0.6B,196,77.74%,40.14,573,243,—
+Open model comparison · timit-core · 192 clips,Cohere Nano 450M,192,96.56%,75.13,0,0,—
+Open model comparison · timit-core · 192 clips,Cohere Nano 450M (preserved tokens),192,96.56%,75.13,0,0,—
+Open model comparison · timit-core · 192 clips,Cohere Transcribe 2B,192,96.18%,75.06,0,0,—
+Open model comparison · timit-core · 192 clips,Cohere 2B (preserved tokens),192,96.18%,75.06,0,0,—
+Open model comparison · timit-core · 192 clips,Zyphra FuseAlign 60k,192,93.44%,47.10,0,0,—
+Open model comparison · timit-core · 192 clips,Nyra WavLM EN,192,92.87%,68.34,0,0,—
+Open model comparison · timit-core · 192 clips,Qwen3-ForcedAligner 0.6B,192,88.85%,41.38,47,0,—
+Open model comparison · timit-core · 192 clips,Meta MMS-FA,192,83.63%,35.32,0,0,—
+Open model comparison · timit-core · 192 clips,PocketSphinx CPU +28 words,192,81.53%,63.16,8,0,—
+Open model comparison · bznsyp · 96 clips,Cohere 2B (preserved tokens),96,98.07%,42.11,0,0,—
+Open model comparison · bznsyp · 96 clips,Qwen3-ForcedAligner 0.6B,96,94.40%,37.40,20,0,—
+Open model comparison · bznsyp · 96 clips,Cohere Nano 450M (preserved tokens),96,94.14%,41.15,0,0,—
+Open model comparison · bznsyp · 96 clips,Zyphra FuseAlign 60k,96,89.50%,75.32,10,0,—
+Open model comparison · bznsyp · 96 clips,Cohere Nano 450M,96,75.40%,37.48,342,0,—
+Open model comparison · bznsyp · 96 clips,Cohere Transcribe 2B,96,75.14%,36.80,342,0,—
+Open model comparison · buckeye-rebuilt · 96 clips,Zyphra FuseAlign 60k,96,99.84%,81.60,0,0,—
+Open model comparison · buckeye-rebuilt · 96 clips,Nyra WavLM EN,96,99.22%,91.38,0,0,—
+Open model comparison · buckeye-rebuilt · 96 clips,Cohere Nano 450M,96,96.74%,83.00,0,0,—
+Open model comparison · buckeye-rebuilt · 96 clips,Cohere Nano 450M (preserved tokens),96,96.74%,83.00,0,0,—
+Open model comparison · buckeye-rebuilt · 96 clips,Cohere Transcribe 2B,96,96.43%,81.60,0,0,—
+Open model comparison · buckeye-rebuilt · 96 clips,Cohere 2B (preserved tokens),96,96.43%,81.60,0,0,—
+Open model comparison · buckeye-rebuilt · 96 clips,Qwen3-ForcedAligner 0.6B,96,89.60%,56.69,39,0,—
+Open model comparison · buckeye-rebuilt · 96 clips,Meta MMS-FA,96,89.44%,43.56,0,0,—
+Open model comparison · buckeye-rebuilt · 96 clips,PocketSphinx CPU +28 words,96,89.29%,81.91,55,0,—
+Open model comparison · buckeye-s05 · 123 clips,Cohere Transcribe 2B,123,93.37%,72.23,0,18,—
+Open model comparison · buckeye-s05 · 123 clips,Cohere 2B (preserved tokens),123,93.37%,72.23,0,18,—
+Open model comparison · buckeye-s05 · 123 clips,Cohere Nano 450M,123,92.62%,71.96,0,30,—
+Open model comparison · buckeye-s05 · 123 clips,Cohere Nano 450M (preserved tokens),123,92.62%,71.96,0,30,—
+Open model comparison · buckeye-s05 · 123 clips,Zyphra FuseAlign 60k,123,90.80%,48.91,33,15,—
+Open model comparison · buckeye-s05 · 123 clips,Nyra WavLM EN,123,88.53%,64.50,0,47,—
+Open model comparison · buckeye-s05 · 123 clips,Qwen3-ForcedAligner 0.6B,123,84.76%,41.20,304,72,—
+Open model comparison · buckeye-s05 · 123 clips,PocketSphinx CPU +28 words,123,76.48%,59.93,149,290,—
+Open model comparison · buckeye-s05 · 123 clips,Meta MMS-FA,123,74.83%,31.91,0,184,—
+Open model comparison · ami-mix-holdout · 24 clips,Zyphra FuseAlign 60k,24,74.15%,53.59,6,37,—
+Open model comparison · ami-mix-holdout · 24 clips,Cohere Transcribe 2B,24,71.72%,62.50,0,37,—
+Open model comparison · ami-mix-holdout · 24 clips,Cohere 2B (preserved tokens),24,71.72%,62.50,0,37,—
+Open model comparison · ami-mix-holdout · 24 clips,Nyra WavLM EN,24,71.60%,61.23,0,62,—
+Open model comparison · ami-mix-holdout · 24 clips,Cohere Nano 450M,24,71.24%,61.83,0,43,—
+Open model comparison · ami-mix-holdout · 24 clips,Cohere Nano 450M (preserved tokens),24,71.24%,61.83,0,43,—
+Open model comparison · ami-mix-holdout · 24 clips,Qwen3-ForcedAligner 0.6B,24,59.34%,40.31,90,66,—
+Open model comparison · ami-mix-holdout · 24 clips,Meta MMS-FA,24,56.55%,24.27,0,103,—
+Open model comparison · ami-mix-holdout · 24 clips,PocketSphinx CPU +28 words,24,51.94%,47.74,31,199,—
+"735 clips, batch 1 · meli",Qwen3 ForcedAligner 0.6B,164,74.88%,38.61,259,47,1
+"735 clips, batch 1 · all",Qwen3 ForcedAligner 0.6B,735,80.51%,40.70,897,288,1
+"735 clips, batch 1 · language-en",Qwen3 ForcedAligner 0.6B,530,80.47%,42.33,654,253,1
+"735 clips, batch 1 · except_s05",Qwen3 ForcedAligner 0.6B,612,78.08%,40.42,593,216,1
+"735 clips, batch 1 · meli-en",Qwen3 ForcedAligner 0.6B,55,81.84%,45.93,36,12,1
+"735 clips, batch 1 · no_text_overlap",Qwen3 ForcedAligner 0.6B,733,80.53%,40.71,896,285,1
+"735 clips, batch 1 · short9",Qwen3 ForcedAligner 0.6B,474,86.92%,41.70,199,8,0
+"735 clips, batch 1 · language-mixed",Qwen3 ForcedAligner 0.6B,39,67.16%,31.77,92,22,0
+"735 clips, batch 1 · meli-mixed",Qwen3 ForcedAligner 0.6B,39,67.16%,31.77,92,22,0
+"735 clips, batch 1 · language-zh",Qwen3 ForcedAligner 0.6B,166,85.22%,37.61,151,13,0
+"735 clips, batch 1 · meli-zh",Qwen3 ForcedAligner 0.6B,70,75.18%,37.86,131,13,0
+"735 clips, batch 1 · ami",Qwen3 ForcedAligner 0.6B,40,63.09%,39.86,138,103,0
+"735 clips, batch 1 · long15",Qwen3 ForcedAligner 0.6B,196,77.74%,40.14,573,243,0
+"735 clips, batch 1 · pause",Qwen3 ForcedAligner 0.6B,75,63.49%,37.53,254,172,0
+"735 clips, batch 1 · interrupt",Qwen3 ForcedAligner 0.6B,94,64.03%,37.63,331,192,0
+"735 clips, batch 1 · timit-core",Qwen3 ForcedAligner 0.6B,192,88.85%,41.38,47,0,0
+"735 clips, batch 1 · bznsyp",Qwen3 ForcedAligner 0.6B,96,94.40%,37.40,20,0,0
+"735 clips, batch 1 · buckeye-rebuilt",Qwen3 ForcedAligner 0.6B,96,89.60%,56.69,39,0,0
+"735 clips, batch 1 · buckeye-s05",Qwen3 ForcedAligner 0.6B,123,84.76%,41.20,304,72,0
+"735 clips, batch 1 · ami-mix-holdout",Qwen3 ForcedAligner 0.6B,24,59.34%,40.31,90,66,0
+"735 clips, batch 8 · meli",Qwen3 ForcedAligner 0.6B,164,74.79%,38.60,257,48,1
+"735 clips, batch 8 · all",Qwen3 ForcedAligner 0.6B,735,80.48%,40.71,898,285,1
+"735 clips, batch 8 · language-en",Qwen3 ForcedAligner 0.6B,530,80.42%,42.33,657,249,1
+"735 clips, batch 8 · except_s05",Qwen3 ForcedAligner 0.6B,612,78.08%,40.44,594,213,1
+"735 clips, batch 8 · meli-en",Qwen3 ForcedAligner 0.6B,55,81.75%,45.88,36,12,1
+"735 clips, batch 8 · no_text_overlap",Qwen3 ForcedAligner 0.6B,733,80.50%,40.72,897,282,1
+"735 clips, batch 8 · short9",Qwen3 ForcedAligner 0.6B,474,87.02%,41.76,199,8,0
+"735 clips, batch 8 · language-mixed",Qwen3 ForcedAligner 0.6B,39,66.96%,31.85,91,22,0
+"735 clips, batch 8 · meli-mixed",Qwen3 ForcedAligner 0.6B,39,66.96%,31.85,91,22,0
+"735 clips, batch 8 · language-zh",Qwen3 ForcedAligner 0.6B,166,85.33%,37.60,150,14,0
+"735 clips, batch 8 · meli-zh",Qwen3 ForcedAligner 0.6B,70,75.18%,37.80,130,14,0
+"735 clips, batch 8 · ami",Qwen3 ForcedAligner 0.6B,40,63.09%,39.94,141,99,0
+"735 clips, batch 8 · long15",Qwen3 ForcedAligner 0.6B,196,77.65%,40.10,574,240,0
+"735 clips, batch 8 · pause",Qwen3 ForcedAligner 0.6B,75,63.45%,37.48,251,172,0
+"735 clips, batch 8 · interrupt",Qwen3 ForcedAligner 0.6B,94,63.94%,37.60,331,189,0
+"735 clips, batch 8 · timit-core",Qwen3 ForcedAligner 0.6B,192,88.92%,41.45,47,0,0
+"735 clips, batch 8 · bznsyp",Qwen3 ForcedAligner 0.6B,96,94.59%,37.43,20,0,0
+"735 clips, batch 8 · buckeye-rebuilt",Qwen3 ForcedAligner 0.6B,96,89.60%,56.84,39,0,0
+"735 clips, batch 8 · buckeye-s05",Qwen3 ForcedAligner 0.6B,123,84.67%,41.17,304,72,0
+"735 clips, batch 8 · ami-mix-holdout",Qwen3 ForcedAligner 0.6B,24,59.22%,40.18,90,66,0
+907 development and held-out clips · dev416,Qwen3 ForcedAligner 0.6B,416,93.09%,36.41,232,3,0
+907 development and held-out clips · all,Qwen3 ForcedAligner 0.6B,907,84.70%,36.69,740,162,1
+907 development and held-out clips · language-zh,Qwen3 ForcedAligner 0.6B,386,87.06%,30.67,247,16,0
+907 development and held-out clips · except_s05,Qwen3 ForcedAligner 0.6B,907,84.70%,36.69,740,162,1
+907 development and held-out clips · dev416-zh,Qwen3 ForcedAligner 0.6B,156,92.58%,27.86,109,3,0
+907 development and held-out clips · short9,Qwen3 ForcedAligner 0.6B,600,87.77%,35.70,227,8,0
+907 development and held-out clips · no_text_overlap,Qwen3 ForcedAligner 0.6B,907,84.70%,36.69,740,162,1
+907 development and held-out clips · long15,Qwen3 ForcedAligner 0.6B,106,76.76%,37.43,353,120,0
+907 development and held-out clips · language-en,Qwen3 ForcedAligner 0.6B,340,81.61%,47.30,362,124,1
+907 development and held-out clips · dev416-en,Qwen3 ForcedAligner 0.6B,156,92.57%,55.42,91,0,0
+907 development and held-out clips · language-mixed,Qwen3 ForcedAligner 0.6B,181,85.40%,30.55,131,22,0
+907 development and held-out clips · dev416-mixed,Qwen3 ForcedAligner 0.6B,104,94.57%,27.31,32,0,0
+907 development and held-out clips · human236,Qwen3 ForcedAligner 0.6B,236,84.32%,32.98,32,0,0
+907 development and held-out clips · human236-en,Qwen3 ForcedAligner 0.6B,38,73.10%,41.50,18,0,0
+907 development and held-out clips · human236-zh,Qwen3 ForcedAligner 0.6B,160,85.85%,30.84,6,0,0
+907 development and held-out clips · human236-mixed,Qwen3 ForcedAligner 0.6B,38,83.87%,36.21,8,0,0
+907 development and held-out clips · ood180,Qwen3 ForcedAligner 0.6B,180,79.09%,41.86,236,27,1
+907 development and held-out clips · ood180-en,Qwen3 ForcedAligner 0.6B,106,82.27%,43.74,117,21,1
+907 development and held-out clips · ood180-buckeye-en,Qwen3 ForcedAligner 0.6B,51,82.59%,42.17,81,9,0
+907 development and held-out clips · ood180-meli-en,Qwen3 ForcedAligner 0.6B,55,81.84%,45.84,36,12,1
+907 development and held-out clips · ood180-mixed,Qwen3 ForcedAligner 0.6B,19,68.53%,34.26,32,5,0
+907 development and held-out clips · ood180-zh,Qwen3 ForcedAligner 0.6B,55,75.18%,40.00,87,1,0
+907 development and held-out clips · long75,Qwen3 ForcedAligner 0.6B,75,65.89%,36.40,240,132,0
+907 development and held-out clips · long75-en,Qwen3 ForcedAligner 0.6B,40,63.09%,39.80,136,103,0
+907 development and held-out clips · pause,Qwen3 ForcedAligner 0.6B,52,65.43%,36.31,172,106,0
+907 development and held-out clips · interrupt,Qwen3 ForcedAligner 0.6B,70,65.59%,36.67,238,126,0
+907 development and held-out clips · long75-zh,Qwen3 ForcedAligner 0.6B,15,75.39%,33.22,45,12,0
+907 development and held-out clips · long75-mixed,Qwen3 ForcedAligner 0.6B,20,65.97%,30.23,59,17,0
+BZNSYP 487 · bznsyp,Qwen3 ForcedAligner 0.6B,487,94.83%,36.76,66,0,0
+"Clean, G.711 and concatenated · clean-en",Qwen3 ForcedAligner 0.6B,192,88.92%,41.48,47,0,0
+"Clean, G.711 and concatenated · g711-en",Qwen3 ForcedAligner 0.6B,192,66.18%,31.54,71,0,0
+"Clean, G.711 and concatenated · long-en",Qwen3 ForcedAligner 0.6B,36,88.41%,43.30,36,0,0
+"Clean, G.711 and concatenated · clean-zh",Qwen3 ForcedAligner 0.6B,96,94.53%,37.33,20,0,0
+"Clean, G.711 and concatenated · g711-zh",Qwen3 ForcedAligner 0.6B,96,95.62%,42.70,15,0,0
+"Clean, G.711 and concatenated · long-zh",Qwen3 ForcedAligner 0.6B,24,95.43%,39.86,18,0,0
+stress_clean · mixed,Qwen3 ForcedAligner 0.6B,39,66.96%,31.85,91,22,0
+stress_clean · en,Qwen3 ForcedAligner 0.6B,192,88.98%,41.53,46,0,0
+stress_clean · zh,Qwen3 ForcedAligner 0.6B,96,94.53%,37.43,20,0,0
+stress_noise · mixed,Qwen3 ForcedAligner 0.6B,39,55.23%,27.86,158,21,0
+stress_noise · en,Qwen3 ForcedAligner 0.6B,192,72.29%,33.59,74,0,0
+stress_noise · zh,Qwen3 ForcedAligner 0.6B,96,82.36%,29.78,10,0,0
+stress_extra · mixed,Qwen3 ForcedAligner 0.6B,39,66.08%,31.32,103,23,0
+stress_extra · en,Qwen3 ForcedAligner 0.6B,192,73.19%,36.60,225,2,0
+stress_extra · zh,Qwen3 ForcedAligner 0.6B,96,90.08%,36.42,86,0,0

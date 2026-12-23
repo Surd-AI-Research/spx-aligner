@@ -1,0 +1,11 @@
+SurdAI licenses its original SPX Aligner code and model weights under the MIT
+License. Third-party components retain their respective licenses.
+
+Apache-2.0 components (see Apache-2.0.txt)
+
+https://huggingface.co/facebook/wav2vec2-base-960h
+https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B
+https://github.com/huggingface/transformers
+
+SPX Aligner modifies encoder layers, text processing, fusion, timing
+refinement and inference. Dictionary licenses are bundled with spxalign.

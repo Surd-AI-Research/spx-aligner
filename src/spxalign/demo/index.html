@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPX Aligner · 逐词试听</title><link href="style.css" rel="stylesheet"></head>
+<body>
+<header><div class="bar"><a class="home" href="/"><svg width="25" height="26" viewBox="0 0 28 28"><path stroke="currentColor" stroke-width="2.8" stroke-linecap="round" d="M3 12v4M8 7v14M14 3v22M20 8v12M25 11v6"/></svg> SPX <span>Aligner</span></a><span class="offline">本地运行</span></div></header>
+<main><h1>哪一秒，说了哪个词？</h1>
+<p>选择示例，或上传录音并填入实际说出的文字。音频只在本机处理。</p>
+<div class="card">
+<div class="examples" id="examples" hidden><span>试听示例</span></div>
+<label id="drop" for="file"><strong id="filelabel">选择音频，或拖入此处</strong><span id="filetip">支持浏览器可解码的音频 · 最长 1 小时</span><input id="file" type="file" accept="audio/*"></label>
+<audio id="audio" controls preload="metadata" hidden></audio>
+<label class="heading" for="text">转写文字</label><textarea id="text" rows="4" maxlength="70000" placeholder="写下录音里说出的话。数字和缩写尽量按实际发音写，不用加时间。"></textarea>
+<div class="controls">
+<label>语言 <select id="lang"><option value="auto">自动判断</option><option value="en">英语</option><option value="zh">中文</option><option value="mixed">中英混读</option></select></label>
+<label id="presets" hidden>场景 <select id="profile"><option value="general">通用</option><option value="phone">手机 · 中文及混读</option></select></label>
+<label>推理 <select id="quality"><option value="fast">Fast · 快速</option><option value="balanced">Balanced · 均衡</option><option value="pro" id="pro" disabled hidden>Pro · 精细</option></select></label>
+<label>精度 <select id="precision"><option value="auto">自动</option><option value="fp32">FP32 · 全精度</option><option value="fp16">FP16 · 仅显卡</option></select></label>
+<label class="showDetails"><input id="details" type="checkbox">标出建议复听的字词</label>
+<button id="run" class="accent" disabled>开始对齐 →</button></div>
+<div id="status" role="status">只填写说出的文字，省略 [laugh]、【叹气】等事件标签。</div></div>
+<section id="results" hidden><div class="summary"><h2>逐词核对</h2><div><button id="json">JSON ↓</button> <button id="srt">SRT ↓</button> <button id="csv">CSV ↓</button></div></div>
+<p id="summary"></p>
+<div class="review" id="review" hidden>
+<div><b id="reviewhead">建议复听</b><span id="reviewline"></span></div>
+<label class="focusReview">复听范围 <select id="riskOrder">
+<option value="warning">自动标出</option>
+<option value="timing">边界风险前 10%</option>
+<option id="asrOrder" value="asr">转写风险前 10%</option>
+</select></label>
+<button id="nextReview">下一处 →</button>
+<small id="explain"></small>
+</div>
+<div class="card">
+<div class="cut"><button id="prev" aria-label="上一个词">‹</button><b id="chosen"></b><button id="next" aria-label="下一个词">›</button><span id="span"></span><button id="play" class="accent">播放切片</button></div>
+<canvas id="wave" aria-label="选中词与前后各一秒的波形"></canvas>
+<div class="controls"><label><input type="checkbox" id="pad"> 前后各多听 150 ms</label><label>速度 <select id="rate"><option value="1">1×</option><option value=".8">0.8×</option><option value=".6">0.6×</option></select></label><button id="stop">停止</button></div>
+<div id="tokens" role="group" aria-label="点击一个词播放它的切片"></div><div id="paging" hidden><button id="before">上一页</button><span id="count"></span><button id="after">下一页</button></div></div></section>
+<footer>转写有误时也可能返回时间戳，请试听核对。SRT 保留原文标点，JSON 和 CSV 提供逐词时间。</footer>
+</main><script src="app.js"></script></body></html>
