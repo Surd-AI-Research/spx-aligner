@@ -1,0 +1,4 @@
+interface:
+  display_name: "SPX Aligner"
+  short_description: "Time Mandarin and English scripts to recorded speech"
+  default_prompt: "Use $spx-aligner to align voice.wav with script.txt and save SRT subtitles and word timestamps as JSON."
