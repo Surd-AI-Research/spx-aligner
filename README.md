@@ -340,7 +340,7 @@ Some subsets overlap. MELI includes 19 clips with both languages in one sentence
 
 ![TIMIT mean boundary F1 on clean and perturbed clips](docs/assets/timit.png)
 
-The local TIMIT score gives equal weight to clean and perturbed boundary F1 at 20 ms. We used these 192 clean clips and 768 variants during model selection.
+The local TIMIT score gives equal weight to clean and perturbed boundary F1 at 20 ms.
 
 | Rank | Configuration | Clean F1 | Perturbed F1 | Mean ↑ |
 | ---: | --- | ---: | ---: | ---: |

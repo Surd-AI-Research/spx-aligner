@@ -167,7 +167,7 @@ THCHS-30 includes repeated readings by ten speakers. MELI includes previously se
 
 ## TIMIT
 
-These local FA-Bench runs cover 192 clean TIMIT clips and 768 variants with reverberation, noise, music or babble. The mean gives equal weight to clean and perturbed 20 ms F1. SPX ran on an RTX 4090 at batch size eight. The external rows use saved runs on the same material. TIMIT informed model selection.
+These local FA-Bench runs cover 192 clean TIMIT clips and 768 variants with reverberation, noise, music or babble. The mean gives equal weight to clean and perturbed 20 ms F1. SPX ran on an RTX 4090 at batch size eight. The external rows use saved runs on the same material.
 
 ![TIMIT local leaderboard](assets/timit.png)
 
