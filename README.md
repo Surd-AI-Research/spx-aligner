@@ -1,6 +1,6 @@
 # SPX Aligner
 
-[Quick start](#quick-start) · [SPX Align Bench](#spx-align-bench) · [Dataset rankings](#dataset-rankings) · [TIMIT and Buckeye](#timit-and-buckeye) · [Inference speed](docs/SPEED.md) · [Complete results](docs/BENCHMARKS.md) · [Usage guide](docs/USAGE.md)
+[Quick start](#quick-start) · [Agent skill](#agent-skill) · [SPX Align Bench](#spx-align-bench) · [Dataset rankings](#dataset-rankings) · [TIMIT and Buckeye](#timit-and-buckeye) · [Inference speed](docs/SPEED.md) · [Complete results](docs/BENCHMARKS.md) · [Usage guide](docs/USAGE.md)
 
 **SPX Aligner** is a forced alignment model by **SurdAI** for Mandarin, English and mixed speech. Give it audio and a transcript to get start and end times for each Chinese character and English word, even when speakers switch languages mid-sentence.
 
@@ -76,6 +76,36 @@ Each JSONL line needs `audio` and `text`. Optional fields are `id` and `language
 ```
 
 Batching can shift some boundaries. Use `--batch-size 1` to match single-file processing on the same hardware and software.
+
+</details>
+
+## Agent skill
+
+Install the [SPX Aligner skill](skills/spx-aligner/SKILL.md) for Codex with Node.js and Git available on your machine.
+
+```bash
+npx -y skills add Surd-AI-Research/spx-aligner --skill spx-aligner -a codex -g -y
+```
+
+Open a new Codex session in the folder containing your recording and its UTF-8 transcript. Try either prompt.
+
+> Use $spx-aligner to align voice.wav with script.txt. Save captions.srt and word timestamps in captions.json.
+
+> 用 $spx-aligner 按 script.txt 的原稿给 voice.wav 打轴，字幕存到 captions.srt，每个汉字和英文单词的起止时间存到 captions.json。
+
+The command installs the skill for your user account. On first use, setup installs Python dependencies in a separate environment and downloads the [model weights](https://huggingface.co/SurdAI/spx-aligner) (about 885 MB). Use Python 3.12 or Python with uv. To reuse local weights, set `SPX_MODEL` to their directory. Alignment runs locally.
+
+<details>
+<summary>Try the sample from a checkout without an agent</summary>
+
+Run these commands from the repository root.
+
+```bash
+python skills/spx-aligner/scripts/setup_spx.py
+python skills/spx-aligner/scripts/spx.py --sample --out demo --formats srt json
+```
+
+Open `demo.srt` for subtitles and `demo.json` for all 11 intervals. To use your files, replace `--sample` with `voice.wav --text-file script.txt` and choose a new output prefix.
 
 </details>
 
